@@ -1,35 +1,145 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apex Auto Lab</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>APEX AUTO LAB | Precision Engineering & Vehicle Care</title>
+    <meta name="description" content="Expert mechanical services for high-performance and luxury vehicles. Diagnostics, tuning, and full restoration at Apex Auto Lab.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="tech-header" data-aos="fade-down">
-        <h1 class="glitch-txt">[ APEX AUTO LAB ]</h1>
-        <div class="tech-info">
-            <p>> SYS.INIT: Precision Auto Care Protocol</p>
-            <p>> DATA: Diagnostics, Tuning, Maintenance</p>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">APEX<span>_LAB</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">//HOME</a></li>
+            <li><a href="#services">//SYSTEMS</a></li>
+            <li><a href="#gallery">//DATABASE</a></li>
+            <li><a href="#contact">//REPAIR_REQ</a></li>
+        </ul>
+        <div class="mobile-menu-btn" style="display:none;">
+            <i class="fas fa-wrench"></i>
         </div>
-        <div class="tech-line" data-aos="expand-right" data-aos-duration="2000"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p>> SYSTEM STATUS: OPTIMAL</p>
+            <h1>PRECISION<br>ENGINEERED.</h1>
+            <p>Advanced diagnostics and mechanical excellence for the modern driver.</p>
+            <a href="#contact" class="btn">Start Diagnostics</a>
+        </div>
     </header>
-    <main class="tech-grid">
-        <h2 data-aos="fade-right">> DATABASE://PORTFOLIO</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="tech-panel">
-            <span>> UPLOAD_IMG.EXE</span><input type="file" id="file-in" class="tech-file"><button id="up-btn" class="tech-btn">EXECUTE</button>
+
+    <!-- Stats Bar -->
+    <div style="background: var(--primary); padding: 20px 5%; display: flex; justify-content: space-around; font-family: 'Share Tech Mono'; font-weight: 900; color: var(--secondary);">
+        <span>[ 15+ YRS EXP ]</span>
+        <span>[ 10K+ ENGINES TUNED ]</span>
+        <span>[ CERTIFIED MASTER TECHS ]</span>
+        <span>[ 24/7 ROADSIDE ]</span>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="mono" style="font-size: 3rem; margin-bottom: 60px;">// SYSTEM_CAPABILITIES</h2>
+            <div class="services-grid">
+                <div class="service-card" data-reveal>
+                    <h3 class="mono">Engine Diagnostics</h3>
+                    <p>Computerized scanning and deep-layer analysis of drive-train health and sensor calibration.</p>
+                </div>
+                <div class="service-card" data-reveal style="transition-delay: 0.1s;">
+                    <h3 class="mono">Performance Tuning</h3>
+                    <p>ECU remapping, exhaust optimization, and suspension geometry for maximum responsiveness.</p>
+                </div>
+                <div class="service-card" data-reveal style="transition-delay: 0.2s;">
+                    <h3 class="mono">Precision Braking</h3>
+                    <p>Hydraulic system overhaul, rotor resurfacing, and high-friction pad replacement.</p>
+                </div>
+                <div class="service-card" data-reveal>
+                    <h3 class="mono">Electrical Systems</h3>
+                    <p>Complex wiring harness repair, alternator load testing, and battery cycle management.</p>
+                </div>
+                <div class="service-card" data-reveal style="transition-delay: 0.1s;">
+                    <h3 class="mono">Transmission Care</h3>
+                    <p>Full gearbox flush, clutch alignment, and differential lubrication services.</p>
+                </div>
+                <div class="service-card" data-reveal style="transition-delay: 0.2s;">
+                    <h3 class="mono">Preventative Main.</h3>
+                    <p>Scheduled fluid analysis, filter cycles, and multi-point structural inspections.</p>
+                </div>
+            </div>
         </div>
-    </main>
-    <footer id="admin-trig">> _SUDO_LOGIN</footer>
-    
-    <div id="lightbox" class="lightbox"><span id="lb-close">[X]</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" style="background: #eee;">
+        <div class="container">
+            <h2 class="mono" style="font-size: 3rem; margin-bottom: 60px;">// PROJECT_ARCHIVE</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1530046339160-ce3e5b0c7a2f?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=2072&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1625047509168-a7026f36aeaf?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=2070&auto=format&fit=crop"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info" data-reveal>
+                <h2 class="mono">REPAIR_REQUEST</h2>
+                <p>Submit your vehicle data for a complimentary diagnostic quote.</p>
+                <div style="margin-top: 40px; font-family: 'Share Tech Mono';">
+                    <p>> ADDR: 1024 Industrial Park, Garage 7</p>
+                    <p>> TEL: (555) 010-1010</p>
+                    <p>> EMAIL: root@apexlab.tech</p>
+                </div>
+                <div style="height: 300px; background: #ddd; margin-top: 50px; border: 2px dashed var(--secondary); display: flex; align-items: center; justify-content: center;">
+                    <span class="mono">LOCATION_MAP.MAP</span>
+                </div>
+            </div>
+            <div class="contact-form" data-reveal>
+                <input type="text" placeholder="VEHICLE MAKE / MODEL">
+                <input type="text" placeholder="YEAR">
+                <input type="email" placeholder="CONTACT_EMAIL">
+                <textarea rows="6" placeholder="DESCRIBE THE ISSUE / FAULT CODES"></textarea>
+                <button class="btn">EXECUTE REQUEST</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col" data-reveal>
+                <h4 class="mono">APEX_AUTO</h4>
+                <p>Leading the industry in automotive diagnostics and high-performance engineering since 2011.</p>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4 class="mono">RESOURCES</h4>
+                <ul>
+                    <li><a href="#">// WARRANTY_POLICY</a></li>
+                    <li><a href="#">// CLIENT_PORTAL</a></li>
+                    <li><a href="#">// PARTS_CATALOG</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4 class="mono">UPTIME</h4>
+                <p>MON - FRI: 0800 - 1800</p>
+                <p>SAT: 0900 - 1400</p>
+                <p>SUN: CLOSED</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 APEX AUTO LAB. ALL RIGHTS RESERVED. ENCRYPTED_BY_ENGINEERS.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

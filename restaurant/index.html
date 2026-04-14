@@ -1,42 +1,177 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Savory Bites Fine Dining</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>L'ARTISAN DU GOÛT | Modern Gastronomy & Fine Dining</title>
+    <meta name="description" content="Embark on a culinary journey at L'Artisan du Goût. Modern techniques meet traditional flavors in an elegant, unforgettable setting.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="line-borders"></div>
-    <header class="rest-hero">
-        <div class="rest-img" data-aos="fade-right" data-aos-duration="1500" style="background-image: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1920&q=80');"></div>
-        <div class="rest-text" data-aos="fade-left" data-aos-duration="1500">
-            <h6>Fine Dining</h6>
-            <h1>Savory Bites</h1>
-            <p>An exquisite culinary journey capturing the essence of modern gastronomy.</p>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo serif">L'Artisan.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Intro</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#about">Story</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p class="uppercase">Michelin Gastronomy</p>
+            <h1>Elegance in<br>Every Plate.</h1>
+            <p>Experience the art of seasonal cuisine, where every ingredient tells a story of the soil and the season.</p>
+            <a href="#reservations" class="btn">Book a Table</a>
         </div>
     </header>
-    <section class="menu-feat">
-        <div class="feat-box" data-aos="fade-up">
-            <h3>Tasting Menu</h3><p>7 courses mapping local terroir.</p>
-        </div>
-        <div class="feat-box" data-aos="fade-up" data-aos-delay="200">
-            <h3>Sommelier Selection</h3><p>Rare vintages globally sourced.</p>
+
+    <!-- About Section -->
+    <section id="about" style="background:#111;">
+        <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+            <div class="about-image" data-reveal>
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop" alt="Chef at work" style="height: 600px; object-fit: cover; border: 1px solid #c4a661; padding: 15px;">
+            </div>
+            <div class="about-text" data-reveal>
+                <h2 class="serif" style="font-size: 3.5rem; margin-bottom: 30px; color: #c4a661;">The Culinary Vision</h2>
+                <p>Chef Julian Ross believes that true luxury lies in simplicity. By sourcing only from local farmers and using traditional fire-cooking methods combined with modern molecular techniques, he creates a menu that is both nostalgic and revolutionary.</p>
+                <p>Every dish is composed with the precision of an architect and the soul of a poet, ensuring that your evening at L'Artisan is more than just dinner—it's a performance.</p>
+                <a href="#menu" class="btn" style="margin-top: 30px;">The Evening Menu</a>
+            </div>
         </div>
     </section>
-    <section class="gallery-sec">
-        <h2 data-aos="fade-in">Gastronomy Gallery</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Append Image</button></div>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="serif" style="font-size: 4rem; text-align: center; margin-bottom: 60px;">The Tasting Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-category" data-reveal>
+                    <h3 class="serif">Entrées</h3>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Foie Gras Parfait</h4>
+                            <p>Organic cherry reduction and toasted brioche.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$28</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Wild Mushroom Velouté</h4>
+                            <p>Truffle oil infusion and thyme oil.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$22</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Scallop Carpaccio</h4>
+                            <p>Finger lime and yuzu-ginger vinaigrette.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$26</span>
+                    </div>
+                </div>
+                <div class="menu-category" data-reveal style="transition-delay: 0.2s;">
+                    <h3 class="serif">Plats Principaux</h3>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Wagyu Ribeye</h4>
+                            <p>Smoked bone marrow and fermented garlic.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$65</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Butter Poached Lobster</h4>
+                            <p>Saffron risotto and sea urchin foam.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$58</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Spring Lamb Loin</h4>
+                            <p>Minted pea purée and red wine reduction.</p>
+                        </div>
+                        <div class="item-dots"></div>
+                        <span class="price">$48</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    <footer id="admin-trig">Admin Privileges</footer>
-    
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="serif" style="font-size: 3rem; text-align: center; margin-bottom: 60px;">Senses Table</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.1s;"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1974&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.2s;"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2069&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.3s;"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=2064&auto=format&fit=crop"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservation-section">
+        <div class="container">
+            <h2 class="serif" style="font-size: 4rem; color: #c4a661;">Secure Your Table</h2>
+            <p>Join us for an unforgettable evening of taste and light.</p>
+            <form class="reservation-form" data-reveal>
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+                <input type="date">
+                <select>
+                    <option>2 People</option>
+                    <option>4 People</option>
+                    <option>6+ People</option>
+                </select>
+                <textarea class="full-width" rows="4" placeholder="Special Requests (e.g. Allergies, Anniversary)"></textarea>
+                <button type="submit" class="btn full-width">Request Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col" data-reveal>
+                <h4 class="serif">L'Artisan.</h4>
+                <p>Modern Gastronomy. Redefined.</p>
+                <div style="font-size: 1.2rem; margin-top: 20px;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                </div>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>CONTACT</h4>
+                <p>15 Rue de Gourmet, Paris</p>
+                <p>+33 1 23 45 67 89</p>
+                <p>table@lartisan.fr</p>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>SERVICE HOURS</h4>
+                <p>Lunch: 12:00 - 15:00</p>
+                <p>Dinner: 19:00 - 00:00</p>
+                <p>Closed on Sundays</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 80px; color: #444; font-size: 0.8rem; letter-spacing: 2px;">
+            &copy; 2026 L'ARTISAN DU GOÛT. CREATED FOR THE CONNOISSEUR.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

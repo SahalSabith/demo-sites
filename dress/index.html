@@ -1,31 +1,119 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elegance Bridal</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>ELEGANCE BRIDAL | Bespoke Gowns & Formal Wear</title>
+    <meta name="description" content="Discover your dream gown at Elegance Bridal. Exquisite fabrics, intricate details, and a personalized experience for your special day.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="romance-bg" style="background-image: url('https://images.unsplash.com/photo-1594992113214-7220a597a7e3?auto=format&fit=crop&w=1920&q=80');">
-        <div class="glass-center" data-aos="zoom-in" data-aos-duration="2000">
-            <h1>Elegance Bridal</h1>
-            <div class="sep"></div>
-            <p>Stunning, intricately detailed bridal & formal wear designed for your most unforgettable moments.</p>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Elegance.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Beginning</a></li>
+            <li><a href="#collections">Gowns</a></li>
+            <li><a href="#about">Our Essence</a></li>
+            <li><a href="#contact">The Fitting</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p class="script" style="font-size: 2rem;">A dream woven in silk</p>
+            <h1>Pure<br>Romance.</h1>
+            <p>Every stitch carries a promise of beauty, timelessness, and grace.</p>
+            <a href="#collections" class="btn">Explore Collections</a>
         </div>
-    </div>
-    <div class="content-area">
-        <h2 class="script-title" data-aos="fade-up">Our Collections</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="admin-glass"><input type="file" id="file-in"><button id="up-btn">Add to Collection</button></div>
-        <footer id="admin-trig">Admin Portal</footer>
-    </div>
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" style="background: #fffafa;">
+        <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+            <div class="about-text" data-reveal>
+                <h2 class="serif" style="font-size: 4rem; margin-bottom: 30px;">An Intimate Couture Experience.</h2>
+                <p>At Elegance Bridal, we believe that choosing a gown is a sacred ritual. We offer private fittings in our light-filled studio, where you can explore our curated range of European silks, chantilly laces, and hand-beaded details.</p>
+                <p>Our lead designer works closely with every bride to ensure that their chosen piece feels like a second skin—perfectly capturing their spirit and silhouette.</p>
+                <a href="#contact" class="btn" style="margin-top: 30px;">Schedule Fitting</a>
+            </div>
+            <div class="about-image" data-reveal>
+                <img src="https://images.unsplash.com/photo-1594462285124-5f36335553b7?q=80&w=1974&auto=format&fit=crop" alt="Brides Gown Detail" style="height: 600px; object-fit: cover; border-radius: 300px 300px 0 0;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections">
+        <div class="container">
+            <h2 class="serif" style="font-size: 3.5rem; text-align: center; margin-bottom: 80px;">The 2026 Collections</h2>
+            <div class="collection-grid">
+                <div class="collection-item" data-reveal>
+                    <div class="collection-img">
+                        <img src="https://images.unsplash.com/photo-1582142407894-ec85a1260a46?q=80&w=2070&auto=format&fit=crop" alt="Timeless Lace">
+                    </div>
+                    <h3 class="serif" style="font-size: 2.5rem;">The Ethereal</h3>
+                    <p class="script" style="font-size: 1.5rem;">Soft tulles and floating silk</p>
+                </div>
+                <div class="collection-item" data-reveal style="transition-delay: 0.2s;">
+                    <div class="collection-img">
+                        <img src="https://images.unsplash.com/photo-1596751303335-ca42b3ca50c1?q=80&w=1974&auto=format&fit=crop" alt="Modern Minimal">
+                    </div>
+                    <h3 class="serif" style="font-size: 2.5rem;">The Modern</h3>
+                    <p class="script" style="font-size: 1.5rem;">Clean lines and architectural drape</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="container" data-reveal>
+            <i class="fas fa-heart" style="color: var(--accent); font-size: 2rem; margin-bottom: 30px;"></i>
+            <p class="quote-text">"I didn't just find a dress; I found the most confident version of myself."</p>
+            <p class="serif" style="margin-top: 30px; letter-spacing: 5px; text-transform: uppercase;">- Elena Chambers, 2025</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container booking-grid">
+            <div class="booking-info" data-reveal>
+                <h2 class="serif" style="font-size: 5rem;">Begin Your<br>Journey.</h2>
+                <p>Fittings are by appointment only to ensure absolute privacy and attention.</p>
+                <div style="margin-top: 50px;">
+                    <p><strong>ATELIER:</strong> 101 Silk Road, Moonlight Valley</p>
+                    <p><strong>CONTACT:</strong> (555) 555-0000</p>
+                    <p><strong>INQUIRIES:</strong> grace@elegancebridal.com</p>
+                </div>
+                <div style="height: 300px; background: #fdf8f8; border-radius: 200px 200px 0 0; margin-top: 50px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--primary);">
+                    <span class="script" style="font-size: 2rem; opacity: 0.5;">Our Secret Studio Map</span>
+                </div>
+            </div>
+            <div class="booking-form" data-reveal>
+                <input type="text" placeholder="THE BRIDE'S NAME">
+                <input type="email" placeholder="EMAIL ADDRESS">
+                <input type="text" placeholder="WEDDING DATE">
+                <textarea rows="6" placeholder="TELL US ABOUT YOUR VISION..."></textarea>
+                <button class="btn" style="width: 100%;">Request Fitting</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Elegance.</div>
+        <div style="display: flex; justify-content: center; gap: 40px; margin-bottom: 40px; font-size: 1.2rem;">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-pinterest"></i>
+            <i class="fab fa-facebook-f"></i>
+        </div>
+        <p>&copy; 2026 ELEGANCE BRIDAL ATELIER. CELEBRATING ETERNAL LOVE.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

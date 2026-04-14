@@ -1,38 +1,220 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iron & Spirit Pro</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>IRON & SPIRIT | Elite Performance Gym</title>
+    <meta name="description" content="Dominate your goals at Iron & Spirit. Elite coaching, state-of-the-art equipment, and a community built on grit.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="gym-hero" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80');">
-        <div class="overlay"></div>
-        <div class="hero-content" data-aos="zoom-out" data-aos-duration="1000">
-            <h1 class="glitch" data-text="DOMINATE">DOMINATE</h1>
-            <p>Forged in sweat. Engineered for greatness.</p>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">IRON.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#gallery">Facility</a></li>
+            <li><a href="#contact">Join Now</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bolt"></i>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <h1>NO<span>LIMITS</span></h1>
+            <p>Forged in Sweat. Engineered for Greatness.</p>
+            <a href="#contact" class="btn">Start Your Transformation</a>
         </div>
     </header>
-    <section class="red-slash" data-aos="fade-up">
-        <div class="slash-content">
-            <h2>Unleash Your Limits</h2>
-            <p>Elite trainers and state-of-the-art bio-mechanics equipment.</p>
+
+    <!-- Stats Section -->
+    <div class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item" data-reveal>
+                <h3>5k+</h3>
+                <p>Members Transformed</p>
+            </div>
+            <div class="stat-item" data-reveal style="transition-delay: 0.2s;">
+                <h3>20+</h3>
+                <p>Expert Coaches</p>
+            </div>
+            <div class="stat-item" data-reveal style="transition-delay: 0.4s;">
+                <h3>50+</h3>
+                <p>Modern Machines</p>
+            </div>
+            <div class="stat-item" data-reveal style="transition-delay: 0.6s;">
+                <h3>24/7</h3>
+                <p>Access Provided</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Programs Section -->
+    <section id="programs">
+        <div class="container">
+            <h2 class="section-title" data-reveal>Choose Your Path</h2>
+            <div class="programs-grid">
+                <div class="program-card" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop" alt="Strength Training">
+                    <div class="program-content">
+                        <h3>Powerlifting</h3>
+                        <p>Build Raw Strength</p>
+                    </div>
+                </div>
+                <div class="program-card" data-reveal style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2070&auto=format&fit=crop" alt="HIIT">
+                    <div class="program-content">
+                        <h3>HIIT Training</h3>
+                        <p>Burn Fat Fast</p>
+                    </div>
+                </div>
+                <div class="program-card" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1548690312-e3b507d17a4d?q=80&w=1974&auto=format&fit=crop" alt="Yoga">
+                    <div class="program-content">
+                        <h3>Bodyweight</h3>
+                        <p>Master Your Mobility</p>
+                    </div>
+                </div>
+                <div class="program-card" data-reveal style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" alt="Cardio">
+                    <div class="program-content">
+                        <h3>Athletic Performance</h3>
+                        <p>Elite Sports Prep</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
-    <section class="gallery-sec">
-        <h2 data-aos="fade-right">The Facility</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">LOAD DATA</button></div>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-reveal>Membership Plans</h2>
+            <div class="pricing-grid">
+                <div class="price-card" data-reveal>
+                    <h3>Basic</h3>
+                    <div class="price">$29<span>/mo</span></div>
+                    <ul>
+                        <li>Full Gym Access</li>
+                        <li>Locker Room Access</li>
+                        <li>Free WiFi</li>
+                    </ul>
+                    <a href="#contact" class="btn">Select Plan</a>
+                </div>
+                <div class="price-card featured" data-reveal style="transition-delay: 0.2s;">
+                    <h3>Elite</h3>
+                    <div class="price">$59<span>/mo</span></div>
+                    <ul>
+                        <li>24/7 Access</li>
+                        <li>Group Classes</li>
+                        <li>Nutrition Planning</li>
+                        <li>Personal Trainer Credits</li>
+                    </ul>
+                    <a href="#contact" class="btn">Select Plan</a>
+                </div>
+                <div class="price-card" data-reveal style="transition-delay: 0.4s;">
+                    <h3>Pro</h3>
+                    <div class="price">$99<span>/mo</span></div>
+                    <ul>
+                        <li>Everything in Elite</li>
+                        <li>Unlimited Guest Passes</li>
+                        <li>Recovery Zone Access</li>
+                        <li>Massage Chairs</li>
+                    </ul>
+                    <a href="#contact" class="btn">Select Plan</a>
+                </div>
+            </div>
+        </div>
     </section>
-    <footer id="admin-trig">SYSTEM LOGIN</footer>
-    
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+
+    <!-- Gallery Section -->
+    <section id="gallery" style="padding: 0;">
+        <div class="gallery-grid">
+            <div class="gallery-item" data-reveal>
+                <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2070&auto=format&fit=crop" alt="Facility 1">
+            </div>
+            <div class="gallery-item" data-reveal>
+                <img src="https://images.unsplash.com/photo-1574673139360-705fe9e564bd?q=80&w=2070&auto=format&fit=crop" alt="Facility 2">
+            </div>
+            <div class="gallery-item" data-reveal>
+                <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=2069&auto=format&fit=crop" alt="Facility 3">
+            </div>
+            <div class="gallery-item" data-reveal>
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1975&auto=format&fit=crop" alt="Facility 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info" data-reveal>
+                <h2>Ready to Start?</h2>
+                <div class="info-item">
+                    <p><strong>ADDRESS:</strong> 456 Power Drive, Metro City</p>
+                    <p><strong>PHONE:</strong> (555) 987-6543</p>
+                    <p><strong>EMAIL:</strong> train@ironspirit.com</p>
+                </div>
+                <div style="height: 300px; background: #222; margin-top: 40px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2006&auto=format&fit=crop" style="opacity: 0.3; width: 100%; height: 100%; object-fit: cover;">
+                    <span style="position: absolute; font-weight: 900; letter-spacing: 2px;">INTERACTIVE MAP LOADING...</span>
+                </div>
+            </div>
+            <div class="contact-form" data-reveal>
+                <input type="text" placeholder="FULL NAME">
+                <input type="email" placeholder="EMAIL ADDRESS">
+                <textarea rows="6" placeholder="TELL US YOUR GOALS"></textarea>
+                <button class="btn">Get Free Trial</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col" data-reveal>
+                <h4>IRON.</h4>
+                <p>The premier destination for serious athletes and transformation seekers. We don't just train; we recreate.</p>
+                <div style="display: flex; gap: 20px; font-size: 1.5rem;">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-facebook"></i>
+                </div>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>EXPLORE</h4>
+                <ul>
+                    <li><a href="#">Coaches</a></li>
+                    <li><a href="#">Schedule</a></li>
+                    <li><a href="#">Community</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>HOURS</h4>
+                <p>MON - FRI: 5AM - 11PM</p>
+                <p>SAT - SUN: 7AM - 9PM</p>
+                <p>24/7 FOR ELITE MEMBERS</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 IRON & SPIRIT GYM. ALL RIGHTS RESERVED. NO EXCUSES.
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" id="lightbox-img">
+    </div>
+
+    <script src="main.js"></script>
 </body>
 </html>

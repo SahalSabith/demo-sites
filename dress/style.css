@@ -1,26 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400&display=swap');
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: 'Cormorant Garamond', serif; background: #fffafb; color: #6e5c62; overflow-x:hidden;}
-.romance-bg { height: 100vh; background-size: cover; background-position: center; background-attachment: fixed; display: flex; align-items: center; justify-content: center; position:relative; }
-.romance-bg::after { content:''; position:absolute; inset:0; background: rgba(255, 250, 251, 0.3); }
-.glass-center { background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 5rem 4rem; border-radius: 300px 300px 0 0; text-align: center; max-width: 550px; border: 1px solid rgba(255,255,255,0.7); box-shadow: 0 30px 60px rgba(0,0,0,0.05); z-index: 10; transform: translateY(10%); }
-h1 { font-family: 'Great Vibes', cursive; font-size: 6rem; color: #b5808b; margin-bottom: 1rem; font-weight: normal; line-height: 1; }
-.sep { height:1px; width:50px; background:#b5808b; margin: 2rem auto; }
-.glass-center p { font-size: 1.3rem; line-height: 1.8; color: #524449; }
-.content-area { padding: 8rem 5%; background: #fffafb; position:relative; z-index:5; }
-.script-title { font-family: 'Great Vibes', cursive; font-size: 5rem; text-align: center; margin-bottom: 4rem; color: #b5808b; font-weight: normal; }
-.dynamic-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px; }
-.gal-item { height: 450px; border-radius: 200px 200px 0 0; overflow: hidden; position: relative; cursor: pointer; box-shadow: 0 15px 30px rgba(181,128,139,0.1); border: 10px solid #fff; transition: 0.5s; }
-.gal-item:hover { transform: translateY(-10px); box-shadow: 0 25px 40px rgba(181,128,139,0.2); border-color: #fdf5f6; }
-.gal-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.8s ease; }
-.gal-item:hover img { transform: scale(1.1); }
-.gal-overlay { display:none; }
-.del-btn { position: absolute; top: 40px; right: 20px; background: rgba(255,255,255,0.8); color: red; border: none; padding: 8px 15px; border-radius: 20px; cursor: pointer; font-family:'Cormorant Garamond'; z-index:10;}
-.admin-glass { display:none; background: rgba(181,128,139,0.05); padding: 3rem; border-radius: 300px; text-align:center; margin-top: 4rem; border: 1px dashed #b5808b; }
-#up-btn { background: #b5808b; color: white; border: none; padding: 15px 30px; border-radius: 30px; cursor: pointer; font-family:'Cormorant Garamond'; font-size:1.2rem; }
-footer { margin-top: 5rem; text-align: center; color: #b5808b; cursor: pointer; opacity: 0.5; font-size: 1.1rem; }
-.lightbox { position:fixed; inset:0; background:rgba(255, 250, 251, 0.98); z-index:999; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:0.5s; }
-.lightbox.show { opacity:1; pointer-events:all; }
-#lightbox-img { max-height:85%; border-radius: 200px 200px 0 0; border: 15px solid #fff; box-shadow: 0 20px 50px rgba(181,128,139,0.2); }
-#lb-close { position:absolute; top:40px; right:60px; font-size:4rem; cursor:pointer; color:#b5808b; font-weight:200; }
+:root {
+    --primary: #f8edeb; /* Pale Pink */
+    --accent: #b5838d; /* Dusty Rose */
+    --bg-white: #ffffff;
+    --text-main: #695e5e;
+    --transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: var(--bg-white);
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+h1, h2, h3, .serif {
+    font-weight: 300;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--accent);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 120px 5%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Animations */
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: var(--transition);
+}
+
+[data-reveal].revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1000px;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 100px;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.4)), url('https://images.unsplash.com/photo-1594992113214-7220a597a7e3?q=80&w=2070&auto=format&fit=crop') center/cover;
+}
+
+.hero-content h1 {
+    font-size: 8rem;
+    line-height: 0.8;
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 50px;
+    background: var(--accent);
+    color: var(--white);
+    border-radius: 100px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: white;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    letter-spacing: 5px;
+    box-shadow: 0 10px 40px rgba(181, 131, 141, 0.4);
+}
+
+/* Collections */
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.collection-item {
+    text-align: center;
+}
+
+.collection-img {
+    height: 600px;
+    border-radius: 300px 300px 0 0;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 15px solid #fdf8f8;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+}
+
+.collection-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: 1s;
+}
+
+.collection-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Stats / Quotes */
+.quote-section {
+    background: #fdf8f8;
+    text-align: center;
+}
+
+.quote-text {
+    font-size: 3.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+    font-style: italic;
+}
+
+/* Contact / Booking */
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.booking-form input, .booking-form textarea {
+    width: 100%;
+    padding: 20px;
+    border: none;
+    border-bottom: 1px solid var(--primary);
+    background: transparent;
+    font-family: inherit;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    padding: 100px 5% 50px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: var(--accent);
+    margin-bottom: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+    
+    .logo {
+        font-size: 2rem;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+}

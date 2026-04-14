@@ -1,30 +1,124 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prime Motors</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>PRIME MOTORS | Customs, Fabrication & Hyper-Performance</title>
+    <meta name="description" content="Enter the future of automotive customization. Exotic builds, custom fabrication, and extreme performance tuning at Prime Motors.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="neon-bg">
-        <header class="cyber-header" data-aos="zoom-in" data-aos-duration="1500">
-            <h1 class="neon-txt">PRIME_MOTORS</h1>
-            <p class="neon-sub">Built for Speed. Exotic Sales. Custom Fabrication.</p>
-        </header>
-        <section class="cyber-gallery">
-            <h2 class="neon-h2" data-aos="fade-right">// THE_GARAGE</h2>
-            <div class="dynamic-gallery" id="gallery-grid"></div>
-            <div id="admin-panel" class="cyber-admin"><input type="file" id="file-in" class="n-file"><button id="up-btn" class="neon-btn">INITIALIZE</button></div>
-            <div id="admin-trig" class="bypass">> BYPASS SECURITY</div>
-        </section>
-    </div>
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo heading">PRIME.</a>
+        <ul class="nav-links">
+            <li><a href="#home">//START</a></li>
+            <li><a href="#modules">//MODULES</a></li>
+            <li><a href="#garage">//GARAGE</a></li>
+            <li><a href="#contact">//INTERFACE</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p>High Priority Build Queue Active</p>
+            <h1>BUILT FOR<br>THE EDGE.</h1>
+            <a href="#modules" class="btn">Initialize Interface</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" style="background:#0a0a0a;">
+        <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+            <div class="about-text" data-reveal>
+                <h2 class="heading" style="font-size: 5rem; color: var(--accent);">Future Tech.<br>Classic Grit.</h2>
+                <p style="font-size: 1.2rem; color: #ccc;">Prime Motors isn't just a workshop; it's a development lab for automotive anomalies. We specialize in taking the impossible and making it reach 200mph.</p>
+                <p style="margin-top: 20px; color: #999;">From one-off carbon fiber body kits to twin-turbocharging high-displacement engines, our team of fabricators and engineers treat every bolt as a critical component of a functional art piece.</p>
+                <a href="#garage" class="btn" style="margin-top: 30px; border-color: var(--accent); color: var(--accent);">Scan Archive</a>
+            </div>
+            <div class="about-image" data-reveal>
+                <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=2070&auto=format&fit=crop" alt="Exotic Car Interior" style="border: 1px solid var(--primary); box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section id="modules">
+        <div class="container">
+            <h2 class="heading" style="font-size: 4rem; text-align: center; margin-bottom: 80px;">Core Specializations</h2>
+            <div class="modules-grid">
+                <div class="module-card" data-reveal>
+                    <h3 class="heading">Aero-Fab</h3>
+                    <p>Custom carbon-Kevlar body architecture designed in virtual wind tunnels for extreme downforce.</p>
+                    <div style="position: absolute; top: 10px; right: 10px; color: var(--primary); font-family: monospace;">[ MOD_01 ]</div>
+                </div>
+                <div class="module-card" data-reveal style="transition-delay: 0.1s;">
+                    <h3 class="heading">Force-Induct</h3>
+                    <p>Twin-scroll turbocharging and cooling systems engineered to push thermal limits.</p>
+                    <div style="position: absolute; top: 10px; right: 10px; color: var(--primary); font-family: monospace;">[ MOD_02 ]</div>
+                </div>
+                <div class="module-card" data-reveal style="transition-delay: 0.2s;">
+                    <h3 class="heading">Cyber-Tune</h3>
+                    <p>State-of-the-art ECU logic and individual throttle body synchronization for instant response.</p>
+                    <div style="position: absolute; top: 10px; right: 10px; color: var(--primary); font-family: monospace;">[ MOD_03 ]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garage Section -->
+    <section id="garage" style="padding: 0;">
+        <div class="garage-grid">
+            <div class="garage-item" data-reveal><img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=2070&auto=format&fit=crop"></div>
+            <div class="garage-item" data-reveal><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2070&auto=format&fit=crop"></div>
+            <div class="garage-item" data-reveal><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=2070&auto=format&fit=crop"></div>
+            <div class="garage-item" data-reveal><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=1964&auto=format&fit=crop"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section style="background: var(--bg-dark); text-align: center;">
+        <div class="container" data-reveal>
+            <p style="font-size: 2.5rem; font-family: 'Teko'; font-style: italic; color: var(--primary);">"The car feels alive. It's not just faster; it's smarter."</p>
+            <p style="margin-top: 20px; text-transform: uppercase; letter-spacing: 3px;">// CLIENT_VOICE: AXEL V.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container cyber-contact">
+            <div class="contact-text" data-reveal>
+                <h2 class="heading">ENTER_SYSTEM</h2>
+                <p style="color: #999; font-size: 1.2rem;">Our intake is limited to 4 major builds per quarter. Connect to the interface for project vetting.</p>
+                <div style="margin-top: 40px; font-family: monospace; color: var(--primary);">
+                    <p>> NODE: 0x7FF_NEON_GARAGE</p>
+                    <p>> UPLINK: +1 (555) CYBER-BUILD</p>
+                    <p>> PROTOCOL: SECURE_TLS_V3</p>
+                </div>
+            </div>
+            <div class="cyber-form" data-reveal>
+                <input type="text" placeholder="SUBJECT_NAME">
+                <input type="email" placeholder="UPLINK_EMAIL">
+                <textarea rows="6" placeholder="BUILD_SPECIFICATIONS"></textarea>
+                <button class="btn" style="width: 100%;">SEND_PACKET</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo heading">PRIME.</div>
+        <p style="color: #444; letter-spacing: 5px;">STAY TUNED. STAY FAST.</p>
+        <div style="display: flex; justify-content: center; gap: 30px; margin-top: 40px; font-size: 1.5rem; color: #333;">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-discord"></i>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

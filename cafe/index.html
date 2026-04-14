@@ -1,47 +1,250 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Artisan Cafe</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>The Artisan Bean | Specialty Coffee & Handcrafted Pastries</title>
+    <meta name="description" content="Experience the finest specialty coffee and organic handcrafted pastries in a cozy, aesthetic environment at The Artisan Bean.">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav data-aos="fade-down" data-aos-duration="1000">
-        <div class="logo">Artisan.</div>
-        <ul class="menu"><li><a href="#about">Story</a></li><li><a href="#gallery">Vibe</a></li></ul>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Artisan.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Vibe</a></li>
+            <li><a href="#contact">Visit</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
     </nav>
-    <header class="hero" style="background-image: linear-gradient(rgba(44,28,22,0.6), rgba(44,28,22,0.8)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1920&q=80');">
-        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
-            <h1>Roasted<br>With Passion</h1>
-            <p>Experience the finest coffee blends and organic pastries in a space designed for comfort.</p>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p class="serif italic">Established 2018</p>
+            <h1>Brewed for the<br>Craft-Conscious</h1>
+            <p>A sanctuary for coffee lovers, where every bean is sourced with ethics and roasted with soul.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
         </div>
     </header>
+
+    <!-- About Section -->
     <section id="about" class="about">
-        <div class="about-grid">
-            <div data-aos="fade-right"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Coffee Pour"></div>
-            <div class="about-text" data-aos="fade-left">
-                <h2>Our Story</h2>
-                <p>We source our beans directly from sustainable farms across the globe, roasting them locally to bring out deep, complex flavor profiles. Come grab a cup.</p>
-                <div class="coffee-card">
-                    <h4>Espresso Bar</h4><p>Single origin delight.</p>
+        <div class="container about-grid">
+            <div class="about-img" data-reveal>
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=2071&auto=format&fit=crop" alt="Coffee Pouring">
+            </div>
+            <div class="about-text" data-reveal>
+                <h2 class="serif">Our Story</h2>
+                <p>The Artisan Bean began as a small passion project in a humble garage. We believed that coffee shouldn't just be a caffeine kick—it should be an experience that connects us to the earth and each other.</p>
+                <p>Today, we work directly with sustainable farms in Ethiopia, Colombia, and Indonesia to bring you the highest quality single-origin beans, roasted daily right here in our cafe.</p>
+                <a href="#gallery" class="btn">View Our Vibe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <h2 class="serif">Daily Rituals</h2>
+                <p>Curated flavors for your morning and beyond.</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-column" data-reveal>
+                    <h3 class="serif accent-title">Specialty Coffee</h3>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Nitro Cold Brew</h4>
+                            <p>Smooth, creamy, and naturally sweet.</p>
+                        </div>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Lavender Latte</h4>
+                            <p>Our signature floral infusion.</p>
+                        </div>
+                        <span class="price">$6.25</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Flat White</h4>
+                            <p>Velvety steamed milk over double espresso.</p>
+                        </div>
+                        <span class="price">$4.75</span>
+                    </div>
+                </div>
+                <div class="menu-column" data-reveal>
+                    <h3 class="serif accent-title">Artisan Pastries</h3>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Almond Croissant</h4>
+                            <p>Double baked with almond frangipane.</p>
+                        </div>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Matcha Scone</h4>
+                            <p>White chocolate drizzle and sea salt.</p>
+                        </div>
+                        <span class="price">$3.75</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Lemon Poppy Muffin</h4>
+                            <p>Organic lemons and organic poppy seeds.</p>
+                        </div>
+                        <span class="price">$4.00</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="gallery" class="gallery-sec">
-        <h2 data-aos="fade-up">The Cafe Vibe</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Upload Vibe</button></div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <h2 class="serif">The Aesthetics</h2>
+                <p>Step inside our cozy world.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047&auto=format&fit=crop" alt="Cafe Interior">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop" alt="Latte Art">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1974&auto=format&fit=crop" alt="Coffee Beans">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1974&auto=format&fit=crop" alt="Bakery Display">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=2070&auto=format&fit=crop" alt="Coffee Cup">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+                <div class="gallery-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=2069&auto=format&fit=crop" alt="Barista working">
+                    <div class="gallery-overlay"><span><i class="fas fa-search-plus"></i></span></div>
+                </div>
+            </div>
+        </div>
     </section>
-    <footer id="admin-trig">Admin Portal</footer>
-    
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonial-card" data-reveal>
+                <i class="fas fa-quote-left"></i>
+                <p>"The best flat white in the city. The atmosphere is productive yet relaxing, and the pastries are always fresh. My daily morning stop."</p>
+                <div class="testimonial-author">Sarah Jenkins, regular</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info" data-reveal>
+                <h2 class="serif">Say Hello</h2>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>123 Artisan Alley, Brooklyn, NY 11201</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hello@artisanbean.com</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder"></div>
+                    <div style="position: absolute; color: white; background: rgba(0,0,0,0.5); padding: 10px 20px;">
+                        Interactive Map Coming Soon
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form" data-reveal>
+                <h2 class="serif">Reservations & Inquiries</h2>
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <textarea rows="6" placeholder="Your Message"></textarea>
+                </div>
+                <button class="btn">Send Message</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col" data-reveal>
+                <h4 class="serif">Artisan.</h4>
+                <p>Elevating your coffee experience one cup at a time. Join our community of craft lovers.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4 class="serif">Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4 class="serif">Hours</h4>
+                <p>Mon - Fri: 7:00 AM - 7:00 PM</p>
+                <p>Sat - Sun: 8:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 The Artisan Bean. All Rights Reserved. Built with Passion.
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" id="lightbox-img">
+    </div>
+
+    <script src="main.js"></script>
 </body>
 </html>

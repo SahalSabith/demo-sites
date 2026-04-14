@@ -1,31 +1,158 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden Crust Bakery</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>THE GOLDEN CRUST | Artisan Bakery & Patisserie</title>
+    <meta name="description" content="Freshly baked happiness at The Golden Crust. Sourdough breads, handmade pastries, and custom cakes in the heart of the city.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="brutal-hero" data-aos="fade-down" data-aos-duration="1000">
-        <div class="brutal-box">
-            <h1 class="bounce-title">Golden Crust</h1>
-            <p>Fresh artisan bread & custom cakes baked daily with joy!</p>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Crust.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Treats</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Bakery Vibe</a></li>
+            <li><a href="#contact">Say Hi</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <p class="script">Fresh from the heart</p>
+            <h1>Baked with Love,<br>Served with Joy.</h1>
+            <p>Our sourdough is proofed for 24 hours to ensure that perfect, golden crunch.</p>
+            <a href="#products" class="btn">View Our Treats</a>
         </div>
-    </div>
-    <div class="b-wrapper">
-        <h2 class="brutal-h2" data-aos="zoom-in">Fresh Out The Oven</h2>
-        <div class="dynamic-gallery" id="gallery-grid"></div>
-        <div id="admin-panel" class="brutal-admin"><input type="file" id="file-in"><button id="up-btn">Add Pastry!</button></div>
-        <div id="admin-trig" class="admin-txt">Baker Login</div>
-    </div>
-    
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+    </header>
+
+    <!-- Featured Products -->
+    <section id="products">
+        <div class="container">
+            <h2 class="heading" style="font-size: 3rem; text-align: center; margin-bottom: 60px;">Today's Favorites</h2>
+            <div class="products-grid">
+                <div class="product-card" data-reveal>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=2072&auto=format&fit=crop" alt="Sourdough">
+                    </div>
+                    <h3 class="heading">Artisan Sourdough</h3>
+                    <p>Natural yeast, stone-ground flour, 24h proof.</p>
+                </div>
+                <div class="product-card" data-reveal style="transition-delay: 0.1s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=1926&auto=format&fit=crop" alt="Croissants">
+                    </div>
+                    <h3 class="heading">Butter Croissants</h3>
+                    <p>Flaky, 81 layers of premium French butter.</p>
+                </div>
+                <div class="product-card" data-reveal style="transition-delay: 0.2s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1974&auto=format&fit=crop" alt="Cupcakes">
+                    </div>
+                    <h3 class="heading">Signature Cupcakes</h3>
+                    <p>Velvety frosting on a cloud-like sponge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="heading" style="font-size: 3rem; text-align: center; margin-bottom: 60px;">Full Bakery Menu</h2>
+            <div class="menu-list">
+                <div class="menu-item" data-reveal>
+                    <div>
+                        <h4 class="heading">Classic Baguette</h4>
+                        <p>Traditional crusty French bread.</p>
+                    </div>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="menu-item" data-reveal>
+                    <div>
+                        <h4 class="heading">Cinnamon Roll</h4>
+                        <p>With cream cheese frosting and pecans.</p>
+                    </div>
+                    <span class="price">$4.25</span>
+                </div>
+                <div class="menu-item" data-reveal>
+                    <div>
+                        <h4 class="heading">Pain au Chocolat</h4>
+                        <p>Dark chocolate center in flaky pastry.</p>
+                    </div>
+                    <span class="price">$4.50</span>
+                </div>
+                <div class="menu-item" data-reveal>
+                    <div>
+                        <h4 class="heading">Quiche of the Day</h4>
+                        <p>Organic eggs and seasonal vegetables.</p>
+                    </div>
+                    <span class="price">$12.00</span>
+                </div>
+                <div class="menu-item" data-reveal>
+                    <div>
+                        <h4 class="heading">Double Choc Cookie</h4>
+                        <p>Sea salt and 70% dark chocolate.</p>
+                    </div>
+                    <span class="price">$3.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="heading" style="font-size: 3rem; text-align: center; margin-bottom: 60px;">The Bakery Vibe</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1541167760496-162955ed2a9f?q=80&w=2070&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1974&auto=format&fit=crop"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info" data-reveal>
+                <h2 class="heading" style="font-size: 4rem;">Come In,<br>It Smells Good!</h2>
+                <div style="margin-top: 40px;">
+                    <p><strong>VISIT:</strong> 22 Pastry Lane, Sweetville</p>
+                    <p><strong>CALL:</strong> (555) 777-8888</p>
+                    <p><strong>EMAIL:</strong> orders@goldencrust.com</p>
+                </div>
+                <div style="height: 300px; background: #eee; border-radius: 30px; margin-top: 40px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2006&auto=format&fit=crop" style="opacity: 0.1; width: 100%; height: 100%; object-fit: cover;">
+                    <span class="heading" style="position: absolute; opacity: 0.5;">FIND US MAP</span>
+                </div>
+            </div>
+            <div class="contact-form" data-reveal>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Email Address">
+                <textarea rows="6" placeholder="Custom Cake Inquiry or Bulk Orders"></textarea>
+                <button class="btn" style="width:100%;">Send Sweet Message</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+        <p>&copy; 2026 THE GOLDEN CRUST BAKERY. MADE WITH WHEAT AND WONDER.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

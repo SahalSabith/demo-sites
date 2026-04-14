@@ -1,34 +1,166 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aura Boutique</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>AURA BOUTIQUE | Minimalist Fashion & Accessories</title>
+    <meta name="description" content="Discover curated minimal elegance at Aura Boutique. Sustainable, premium apparel and accessories for the conscious individual.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="b-frame">
-        <header class="boutique-hero">
-            <h1 class="bg-text" data-aos="fade-in" data-aos-duration="2000">AURA</h1>
-            <div class="b-card" data-aos="fade-up" data-aos-duration="1200">
-                <p>Curated Elegance</p>
-                <h2>Avant-Garde Apparel & Delicate Accessories</h2>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">Aura.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="mobile-menu-btn" style="display:none; cursor:pointer; font-size:1.5rem;">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-img-left" data-reveal>
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1920&auto=format&fit=crop" alt="Fall Look">
+        </div>
+        <div class="hero-content" data-reveal>
+            <p>Spring / Summer 2026</p>
+            <h1>Effortless<br>Elegance.</h1>
+            <a href="#collections" class="btn">Discover Now</a>
+        </div>
+        <div class="hero-img-right" data-reveal style="transition-delay: 0.3s;">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1920&auto=format&fit=crop" alt="Summer Look">
+        </div>
+    </header>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections-section">
+        <div class="container">
+            <div class="collections-grid">
+                <div class="collection-item" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" alt="The Minimalist">
+                    <div class="collection-info">
+                        <h3>The Minimalist</h3>
+                        <a href="#" class="btn" style="border-color:white; color:white;">Shop Now</a>
+                    </div>
+                </div>
+                <div class="collection-item" data-reveal style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1974&auto=format&fit=crop" alt="Linen Series">
+                    <div class="collection-info">
+                        <h3>Linen Series</h3>
+                        <a href="#" class="btn" style="border-color:white; color:white;">Shop Now</a>
+                    </div>
+                </div>
             </div>
-            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1920&q=80" alt="Fashion" class="b-img" data-aos="fade-left" data-aos-duration="1500">
-        </header>
-        <section class="gallery-sec">
-            <h3 class="sec-title" data-aos="fade-up">The Collection</h3>
-            <div class="dynamic-gallery" id="gallery-grid"></div>
-            <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Append Collection</button></div>
-        </section>
-        <footer id="admin-trig">Dashboard access</footer>
-    </div>
-    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="../shared_admin.js"></script>
-    <script>AOS.init({once:true});</script>
+        </div>
+    </section>
+
+    <!-- Shop Section / Products -->
+    <section id="shop">
+        <div class="container">
+            <h2 class="serif" style="font-size: 3rem; margin-bottom: 60px; text-align: center;">Curated Favorites</h2>
+            <div class="product-grid">
+                <div class="product-card" data-reveal>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?q=80&w=1996&auto=format&fit=crop" alt="Wool Coat">
+                    </div>
+                    <h4>Oversized Wool Coat</h4>
+                    <p class="price">$320.00</p>
+                </div>
+                <div class="product-card" data-reveal style="transition-delay: 0.1s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=2070&auto=format&fit=crop" alt="Jeans">
+                    </div>
+                    <h4>Recycled Denim</h4>
+                    <p class="price">$145.00</p>
+                </div>
+                <div class="product-card" data-reveal style="transition-delay: 0.2s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1550630968-6793cf7f28ed?q=80&w=1974&auto=format&fit=crop" alt="Silk Dress">
+                    </div>
+                    <h4>Midnight Silk Dress</h4>
+                    <p class="price">$210.00</p>
+                </div>
+                <div class="product-card" data-reveal style="transition-delay: 0.3s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=2070&auto=format&fit=crop" alt="Cashmere Scarf">
+                    </div>
+                    <h4>Cashmere Blend Scarf</h4>
+                    <p class="price">$85.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background:#fff;">
+        <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+            <div class="about-text" data-reveal>
+                <h2 class="serif" style="font-size: 3.5rem; margin-bottom: 30px;">Slow Fashion, Perpetual Style.</h2>
+                <p>Aura Boutique was founded on the principle that quality should never be sacrificed for speed. We partner with ethical artisans to create pieces that are meant to be worn, loved, and passed down.</p>
+                <p>Every collection is a conversation between natural materials and modern architecture, resulting in silhouettes that feel as good as they look.</p>
+                <a href="#" class="btn" style="margin-top: 30px;">Our Ethics</a>
+            </div>
+            <div class="about-image" data-reveal>
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1920&auto=format&fit=crop" alt="Studio View" style="height: 600px; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery -->
+    <section id="gallery">
+        <div class="container">
+            <h3 class="serif" style="font-size: 2rem; margin-bottom: 40px; text-align: center;">Follow @AURAIBOUTIQUE</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1920&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.1s;"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.2s;"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1920&auto=format&fit=crop"></div>
+                <div class="gallery-item" data-reveal style="transition-delay: 0.3s;"><img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1920&auto=format&fit=crop"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col" data-reveal>
+                <h4 class="logo">Aura.</h4>
+                <p>Curated minimalist essentials for the modern lifestyle. Ethical, sustainable, and timeless.</p>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>NEWSLETTER</h4>
+                <p>Join our list for early access and seasonal updates.</p>
+                <div style="margin-top:20px; display:flex;">
+                    <input type="email" placeholder="Email Address" style="padding:10px; border:1px solid #ddd; border-right:none; outline:none; flex:1;">
+                    <button style="padding:10px 20px; background:#222; color:white; border:none; cursor:pointer;">Join</button>
+                </div>
+            </div>
+            <div class="footer-col" data-reveal>
+                <h4>LOCATION</h4>
+                <p>42 Minimalist Blvd,<br>Berlin, Germany</p>
+                <p>hello@auraboutique.com</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 80px; color: #aaa; font-size: 0.75rem; letter-spacing: 2px;">
+            &copy; 2026 AURA BOUTIQUE. PRIVACY POLICY. TERMS OF SERVICE.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
