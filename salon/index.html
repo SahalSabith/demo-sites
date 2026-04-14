@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sharp Edge | Demo Website</title>
+    <meta name="description" content="Elevate your look with our professional grooming services.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">The Sharp Edge</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div>
+            <h1>Precision Cuts. Classic Style.</h1>
+            <p>Elevate your look with our professional grooming services.</p>
+            <a href="#services" class="btn">Explore Our Services</a>
+        </div>
+    </header>
+
+    <section id="about" class="reveal">
+        <h2 class="section-title">About Us</h2>
+        <div class="about-container">
+            <p>Welcome to The Sharp Edge. We pride ourselves on delivering top-tier experiences for our clients. Built on a foundation of quality, dedication, and passion, our team is committed to excellence in everything we do whether you are a regular or visiting for the first time. Experience premium quality in our local offering.</p>
+        </div>
+    </section>
+
+    <section id="services" class="reveal" style="background: var(--card-bg);">
+        <h2 class="section-title">Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Classic Haircut</h3>
+                <p>Tailored cuts to match your style.</p>
+            </div>
+            <div class="card">
+                <h3>Beard Trimming</h3>
+                <p>Keep your beard sharp and healthy.</p>
+            </div>
+            <div class="card">
+                <h3>Hot Towel Shave</h3>
+                <p>A relaxing, traditional shaving experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="reveal">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Hidden Admin Panel -->
+        <div id="admin-panel">
+            <h3>&#128274; Admin Panel: Image Management</h3>
+            <div class="admin-controls">
+                <input type="file" id="image-upload" accept="image/*">
+                <button class="btn" id="upload-btn">Upload to Gallery</button>
+            </div>
+            <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.8;">Images are stored via Cloudinary uploads or locally simulated depending on config.</p>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged view">
+    </div>
+
+    <section id="testimonials" class="reveal" style="background: var(--card-bg);">
+        <h2 class="section-title">What They Say</h2>
+        <div class="grid">
+            <div class="card">
+                <p class="testimonial">"Absolutely outstanding service! I've never been more impressed by the quality and attention to detail. Highly recommend The Sharp Edge!"</p>
+                <p class="testimonial-author">- Sarah Jenkins</p>
+            </div>
+            <div class="card">
+                <p class="testimonial">"A wonderful experience from start to finish. The team is friendly, professional, and excellent at what they do."</p>
+                <p class="testimonial-author">- Mark T.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Contact & Location</h2>
+        <div class="grid" style="align-items: start;">
+            <div class="card">
+                <form onsubmit="event.preventDefault(); alert('We received your message!');">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Inquiry</button>
+                </form>
+            </div>
+            <div class="card map-placeholder" style="height: 100%; display: flex; align-items: center; justify-content: center; background: #ddd; color: #555;">
+                <p>[ Google Maps Placeholder ]</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Sharp Edge. Premium Local Business Demo.</p>
+        <span id="admin-lock" class="admin-lock" title="Click to access Admin Panel">&#128274; Admin</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
