@@ -1,209 +1,27 @@
+
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iron & Spirit Pro | Premium Experience</title>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="style.css">
-</head>
+<html>
+<head><title>Iron and Spirit Pro</title><link rel="stylesheet" href="style.css"></head>
 <body>
-    <!-- Animated background gradient blobs -->
-    <div class="bg-blob blob-1"></div>
-    <div class="bg-blob blob-2"></div>
-
-    <nav class="glass-nav">
-        <div class="nav-container">
-            <div class="logo">Iron & Spirit Pro</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">Story</a></li>
-                <li><a href="#services">Expertise</a></li>
-                <li><a href="#gallery">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="hamburger"><i class="ph ph-list"></i></button>
-        </div>
-    </nav>
-
-    <header id="home" class="hero">
-        <div class="hero-bg" style="background-image: url('https://picsum.photos/seed/fitnesscover/1920/1080');"></div>
-        <div class="hero-content">
-            <div class="reveal-box">
-                <span class="eyebrow intro-anim">Welcome to the elite</span>
-            </div>
-            <h1 class="stagger-heading">Unleash Potential.</h1>
-            <p class="fade-up intro-anim-delay">Elite training facilities, bio-mechanical analytics, and world-class coaches to push your physical limits.</p>
-            <div class="hero-actions intro-anim-delay-2">
-                <a href="#services" class="btn primary-btn"><span class="btn-text">Discover</span> <i class="ph ph-arrow-right"></i></a>
-                <a href="#about" class="btn text-btn">Our Story</a>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <section id="about" class="section">
-            <div class="container section-grid">
-                <div class="section-text scroll-reveal left">
-                    <span class="badge">Who We Are</span>
-                    <h2 class="title">Defining the Standard of Excellence</h2>
-                    <p class="desc">We don't just provide a service; we curate an experience. Every detail of Iron & Spirit Pro is meticulously crafted to ensure our clients receive nothing but world-class treatment. Our commitment to innovation and classical technique sets us apart.</p>
-                    <div class="stats-row">
-                        <div class="stat-box">
-                            <h4>10+</h4>
-                            <span>Years Elite</span>
-                        </div>
-                        <div class="stat-box">
-                            <h4>99%</h4>
-                            <span>Satisfaction</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="img-wrapper scroll-reveal right">
-                    <img src="https://picsum.photos/seed/fitnessstory/800/800" alt="About us" class="parallax-img">
-                    <div class="glass-float-card">Premium <br>Quality Assured</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="services" class="section split-bg">
-            <div class="container relative">
-                <div class="text-center mb-5 scroll-reveal up">
-                    <span class="badge">Our Expertise</span>
-                    <h2 class="title">Signature Services</h2>
-                </div>
-                
-                <div class="bento-grid">
-                    <div class="bento-card scroll-reveal up style-1">
-                        <div class="card-icon"><i class="ph ph-star-four"></i></div>
-                        <h3>1-on-1 Coaching</h3>
-                        <p>Bespoke programming focusing on total body transformation.</p>
-                    </div>
-                    <div class="bento-card scroll-reveal up delay-1 style-2">
-                        <div class="card-icon"><i class="ph ph-diamond"></i></div>
-                        <h3>HIIT Dynamics</h3>
-                        <p>High-octane group conditioning for max calorie burn.</p>
-                    </div>
-                    <div class="bento-card scroll-reveal up delay-2 wide-card">
-                        <div class="card-icon"><i class="ph ph-crown"></i></div>
-                        <div class="wide-content">
-                            <h3>Recovery Suite</h3>
-                            <p>Ice baths, saunas, and sports massage therapy.</p>
-                            <a href="#contact" class="btn-link">Book Now <i class="ph ph-arrow-up-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Dynamic Marquee Testimonials -->
-        <section class="marquee-section">
-            <div class="marquee-container">
-                <div class="marquee-track">
-                    <div class="testimonial">"Unparalleled attention to detail. The best experience." — Taylor M.</div>
-                    <div class="testimonial"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i> "Phenomenal from start to finish." — Jordan K.</div>
-                    <div class="testimonial">"Iron & Spirit Pro redefines premium quality. Absolutely love it." — Alex D.</div>
-                    <div class="testimonial">"Unparalleled attention to detail. The best experience." — Taylor M.</div>
-                    <div class="testimonial"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i> "Phenomenal from start to finish." — Jordan K.</div>
-                    <div class="testimonial">"Iron & Spirit Pro redefines premium quality. Absolutely love it." — Alex D.</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="gallery" class="section">
-            <div class="container">
-                <div class="flex-between mb-4 scroll-reveal up">
-                    <div>
-                        <span class="badge">Portfolio</span>
-                        <h2 class="title">Visual Showcase</h2>
-                    </div>
-                    <p class="desc minimal">A curated selection of our finest work, demonstrating our capabilities and aesthetic vision.</p>
-                </div>
-                
-                <div class="masonry-gallery" id="gallery-grid">
-                    <!-- Javascript populates this -->
-                </div>
-
-                <!-- Admin Dashboard for Images -->
-                <div id="admin-panel" class="glass-admin">
-                    <div class="admin-header">
-                        <h3><i class="ph ph-faders"></i> Gallery Management</h3>
-                        <span class="close-admin"><i class="ph ph-x"></i></span>
-                    </div>
-                    <div class="admin-body">
-                        <label for="image-upload" class="file-drop-area">
-                            <span class="fake-btn">Choose Image</span>
-                            <span class="file-msg">or drag and drop here</span>
-                            <input class="file-input" type="file" id="image-upload" accept="image/*">
-                        </label>
-                        <button class="btn primary-btn admin-btn" id="upload-btn">Upload to Showcase</button>
-                        <p class="admin-note"><i class="ph ph-info"></i> Images are processed via LocalStorage Base64 or Cloudinary endpoints.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container section-grid">
-                <div class="contact-info scroll-reveal left">
-                    <span class="badge">Get in Touch</span>
-                    <h2 class="title">Let's Create<br>Something Beautiful</h2>
-                    <ul class="contact-list">
-                        <li>
-                            <div class="icon-circle"><i class="ph ph-map-pin"></i></div>
-                            <div>
-                                <h5>Location</h5>
-                                <p>123 Luxury Boulevard, Metro City, 90210</p>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="icon-circle"><i class="ph ph-phone"></i></div>
-                            <div>
-                                <h5>Direct Line</h5>
-                                <p>+1 (555) 987-6543</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-                <div class="form-wrapper scroll-reveal right">
-                    <form class="modern-form" onsubmit="event.preventDefault(); alert('Message successfully sent!');">
-                        <h4>Send an Inquiry</h4>
-                        <div class="input-modern">
-                            <input type="text" id="name" required placeholder=" ">
-                            <label for="name">Your Name</label>
-                        </div>
-                        <div class="input-modern">
-                            <input type="email" id="email" required placeholder=" ">
-                            <label for="email">Email Address</label>
-                        </div>
-                        <div class="input-modern">
-                            <textarea id="message" rows="4" required placeholder=" "></textarea>
-                            <label for="message">Your Message</label>
-                        </div>
-                        <button type="submit" class="btn primary-btn full-w">Submit Inquiry <i class="ph ph-paper-plane-tilt"></i></button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Iron & Spirit Pro. Premium Web Presence.</p>
-            <div class="admin-trigger" id="admin-lock" title="Admin Portal">
-                <i class="ph ph-lock-key"></i> System Login
-            </div>
-        </div>
-    </footer>
-
-    <!-- Lightbox Modal -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close"><i class="ph ph-x"></i></button>
-        <div class="lightbox-content">
-            <img id="lightbox-img" src="" alt="Zoomed view">
+    <div class="slant-hero" style="background-image: url('https://picsum.photos/seed/gymcover/1920/1080');">
+        <div class="hero-overlay">
+            <h1>IRON & SPIRIT<br>PRO</h1>
+            <p>Push past your physical limits with elite training.</p>
         </div>
     </div>
-
+    <div class="red-bar">
+        <h2>Unleash Potential</h2>
+        <div class="services"><span>1-on-1 Coaching</span> / <span>HIIT Dynamics</span> / <span>Recovery</span></div>
+    </div>
+    <div class="dark-content">
+        <h2>Facility Showcase</h2>
+        <div class="dynamic-gallery"></div>
+        <div id="admin-panel" style="display:none; margin-top: 2rem; background: #222; padding: 20px;">
+           <input type="file" id="file-in" style="color:#fff;"><button id="up-btn" class="red-btn">UPLOAD</button>
+        </div>
+        <div id="admin-trig" class="admin">ADMIN LOGIN</div>
+    </div>
+    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
     <script src="script.js"></script>
 </body>
 </html>
