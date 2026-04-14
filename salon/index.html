@@ -1,30 +1,36 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>The Sharp Edge</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sharp Edge Salon</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <div class="asym-container">
-        <header class="header">
-            <h1 class="vertical-text">SHARP EDGE</h1>
-            <div class="hero-img">
-                <img src="https://picsum.photos/seed/saloncover/800/1200" alt="Model">
+    <div class="side-nav">SHARP EDGE</div>
+    <main class="salon-main">
+        <header class="salon-hero">
+            <div class="text-block" data-aos="fade-right" data-aos-duration="1000">
+                <h1>Precision.<br>Style.</h1>
+                <p>Architectural cuts and bespoke treatments for the modern individual.</p>
             </div>
-            <div class="info-block">
-                <h2>Precision.<br>Style.</h2>
-                <p>A contemporary studio redefining grooming with architectural cuts and bespoke treatments.</p>
-                <ul><li>Bespoke Haircuts</li><li>Beard Sculpting</li></ul>
+            <div class="img-block" data-aos="fade-left" data-aos-duration="1200">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=80" alt="Salon">
             </div>
         </header>
-        <section class="gallery-block">
-            <h3>Lookbook</h3>
-            <div class="dynamic-gallery"></div>
-            <div id="admin-panel" style="display:none; padding:20px; border: 1px solid #000; margin-top:20px;">
-                <input type="file" id="file-in"><button id="up-btn" class="blk-btn">Upload</button>
-            </div>
+        <section class="gallery-sec">
+            <h2 data-aos="fade-up">Lookbook</h2>
+            <div class="dynamic-gallery" id="gallery-grid"></div>
+            <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Add to Lookbook</button></div>
         </section>
-        <footer id="admin-trig">System Admin</footer>
-    </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+        <footer id="admin-trig">Admin Access</footer>
+    </main>
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

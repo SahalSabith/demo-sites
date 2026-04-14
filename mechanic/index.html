@@ -1,23 +1,35 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Apex Auto Lab</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Auto Lab</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <header class="tech-header">
-        <h1>[ APEX AUTO LAB ]</h1>
-        <p>> SYS.INIT: Precision Auto Care Protocol</p>
-        <p>> DATA: Diagnostics, Tuning, Maintenance</p>
-        <div class="tech-line"></div>
+    <header class="tech-header" data-aos="fade-down">
+        <h1 class="glitch-txt">[ APEX AUTO LAB ]</h1>
+        <div class="tech-info">
+            <p>> SYS.INIT: Precision Auto Care Protocol</p>
+            <p>> DATA: Diagnostics, Tuning, Maintenance</p>
+        </div>
+        <div class="tech-line" data-aos="expand-right" data-aos-duration="2000"></div>
     </header>
     <main class="tech-grid">
-        <h2>DATABASE://PORTFOLIO</h2>
-        <div class="dynamic-gallery"></div>
-        <div id="admin-panel" class="tech-panel" style="display:none;">
+        <h2 data-aos="fade-right">> DATABASE://PORTFOLIO</h2>
+        <div class="dynamic-gallery" id="gallery-grid"></div>
+        <div id="admin-panel" class="tech-panel">
             <span>> UPLOAD_IMG.EXE</span><input type="file" id="file-in" class="tech-file"><button id="up-btn" class="tech-btn">EXECUTE</button>
         </div>
     </main>
     <footer id="admin-trig">> _SUDO_LOGIN</footer>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">[X]</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    
+    <div id="lightbox" class="lightbox"><span id="lb-close">[X]</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

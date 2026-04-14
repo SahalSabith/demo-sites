@@ -1,34 +1,42 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Savory Bites Fine Dining</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savory Bites Fine Dining</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <header class="lux-hero" style="background-image: url('https://picsum.photos/seed/luxrest/1920/1080');">
-        <div class="lux-box">
-            <div class="logo">SAVORY</div>
-            <h1>Culinary<br>Excellence</h1>
-            <p>A fine dining experience merging classical tradition with modern flavor profiles.</p>
+    <div class="line-borders"></div>
+    <header class="rest-hero">
+        <div class="rest-img" data-aos="fade-right" data-aos-duration="1500" style="background-image: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="rest-text" data-aos="fade-left" data-aos-duration="1500">
+            <h6>Fine Dining</h6>
+            <h1>Savory Bites</h1>
+            <p>An exquisite culinary journey capturing the essence of modern gastronomy.</p>
         </div>
     </header>
-    <section class="menu-intro">
-        <div class="gold-line"></div>
-        <h2>Signature Offerings</h2>
-        <div class="services">
-            <div class="serv-item"><h4>Chef's Tasting</h4><p>7-course curated journey</p></div>
-            <div class="serv-item"><h4>Wine Pairing</h4><p>Exclusive vineyard selections</p></div>
+    <section class="menu-feat">
+        <div class="feat-box" data-aos="fade-up">
+            <h3>Tasting Menu</h3><p>7 courses mapping local terroir.</p>
+        </div>
+        <div class="feat-box" data-aos="fade-up" data-aos-delay="200">
+            <h3>Sommelier Selection</h3><p>Rare vintages globally sourced.</p>
         </div>
     </section>
-    <section class="gallery-wrapper">
-        <h2>The Experience</h2>
-        <div class="dynamic-gallery"></div>
-        <div id="admin-panel" style="display:none; padding: 2rem; border: 1px solid #d4af37; margin-top: 2rem; text-align:center;">
-             <input type="file" id="file-in"><button id="up-btn" class="gold-btn">Add Image</button>
-        </div>
+    <section class="gallery-sec">
+        <h2 data-aos="fade-in">Gastronomy Gallery</h2>
+        <div class="dynamic-gallery" id="gallery-grid"></div>
+        <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Append Image</button></div>
     </section>
-    <footer>
-        <p>&copy; 2026 Savory. <span id="admin-trig">Admin</span></p>
-    </footer>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    <footer id="admin-trig">Admin Privileges</footer>
+    
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

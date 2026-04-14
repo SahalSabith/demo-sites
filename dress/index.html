@@ -1,23 +1,31 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Elegance Bridal</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Bridal</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <div class="romance-bg" style="background-image: url('https://picsum.photos/seed/dressback/1920/1080');">
-        <div class="glass-center">
+    <div class="romance-bg" style="background-image: url('https://images.unsplash.com/photo-1594992113214-7220a597a7e3?auto=format&fit=crop&w=1920&q=80');">
+        <div class="glass-center" data-aos="zoom-in" data-aos-duration="2000">
             <h1>Elegance Bridal</h1>
-            <p>Stunning, intricately detailed bridal and formal wear designed to make your most unforgettable moments perfect.</p>
+            <div class="sep"></div>
+            <p>Stunning, intricately detailed bridal & formal wear designed for your most unforgettable moments.</p>
         </div>
     </div>
     <div class="content-area">
-        <h2 class="script-title">Our Collections</h2>
-        <div class="dynamic-gallery"></div>
-        <div id="admin-panel" class="admin-glass">
-            <input type="file" id="file-in"><button id="up-btn" class="glass-btn">Upload to Gallery</button>
-        </div>
+        <h2 class="script-title" data-aos="fade-up">Our Collections</h2>
+        <div class="dynamic-gallery" id="gallery-grid"></div>
+        <div id="admin-panel" class="admin-glass"><input type="file" id="file-in"><button id="up-btn">Add to Collection</button></div>
         <footer id="admin-trig">Admin Portal</footer>
     </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

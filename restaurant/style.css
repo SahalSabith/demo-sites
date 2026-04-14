@@ -1,30 +1,33 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@200;300;400&display=swap');
 * { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: 'Montserrat', sans-serif; background: #080808; color: #fff; text-align: center; }
-.lux-hero { height: 100vh; background-size: cover; background-attachment: fixed; display: flex; align-items: center; justify-content: center; position: relative; }
-.lux-hero::before { content: ''; position: absolute; inset:0; background: rgba(0,0,0,0.6); }
-.lux-box { border: 1px solid #d4af37; padding: 4rem; backdrop-filter: blur(10px); background: rgba(0,0,0,0.4); z-index: 10; max-width: 600px; box-shadow: 0 0 30px rgba(212,175,55,0.1); }
-.logo { letter-spacing: 10px; font-family: 'Cinzel', serif; font-size: 1.2rem; color: #d4af37; margin-bottom: 2rem; }
-h1 { font-family: 'Cinzel', serif; font-size: 4rem; text-transform: uppercase; margin-bottom: 1rem; font-weight: 400; }
-p { font-weight: 300; letter-spacing: 1px; opacity: 0.8; line-height: 1.8; }
-.menu-intro { padding: 6rem 5%; }
-.gold-line { width: 2px; height: 100px; background: #d4af37; margin: 0 auto 3rem; }
-h2 { font-family: 'Cinzel'; font-size: 2.5rem; color: #d4af37; margin-bottom: 3rem; font-weight: 400; letter-spacing: 2px; }
-.services { display: flex; justify-content: center; gap: 4rem; }
-.serv-item h4 { font-size: 1.5rem; margin-bottom: 0.5rem; font-weight: 300; font-family: 'Cinzel'; }
-.gallery-wrapper { padding: 0 5% 6rem; }
-.dynamic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
-.gal-item { height: 400px; position: relative; overflow: hidden; cursor: pointer; }
-.gal-item img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(50%); transition: 0.5s; }
+body { font-family: 'Montserrat', sans-serif; background: #0c0c0c; color: #f4f4f4; overflow-x:hidden; }
+.line-borders { position:fixed; inset:20px; border: 1px solid rgba(212,175,55,0.2); pointer-events:none; z-index:900; }
+.rest-hero { display:flex; height:100vh; padding: 20px; }
+.rest-img { width: 50%; background-size: cover; background-position: center; filter: brightness(0.7); }
+.rest-text { width: 50%; display:flex; flex-direction:column; justify-content:center; padding: 5rem; text-align:center; }
+h6 { font-family: 'Montserrat'; font-weight: 300; letter-spacing: 5px; color: #d4af37; text-transform: uppercase; margin-bottom: 2rem; }
+h1 { font-family: 'Cormorant Garamond', serif; font-size: 5rem; font-weight: 300; margin-bottom: 2rem; }
+.rest-text p { font-weight: 200; font-size: 1.2rem; line-height: 1.8; opacity: 0.8; max-width: 400px; margin: 0 auto; }
+.menu-feat { display:flex; padding: 8rem 5%; justify-content:center; gap: 5rem; background: #111; }
+.feat-box { text-align:center; padding: 3rem; border: 1px solid rgba(255,255,255,0.05); transition: 0.4s; }
+.feat-box:hover { border-color: #d4af37; background: rgba(212,175,55,0.05); transform: translateY(-10px); }
+.feat-box h3 { font-family: 'Cormorant Garamond'; font-size: 2.5rem; color: #d4af37; margin-bottom: 1rem; font-weight: 400; }
+.feat-box p { font-weight: 300; opacity: 0.7; }
+.gallery-sec { padding: 8rem 5%; text-align:center; }
+h2 { font-family: 'Cormorant Garamond'; font-size: 3.5rem; margin-bottom: 3rem; font-weight: 300; }
+.dynamic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; }
+.gal-item { height: 450px; position:relative; overflow:hidden; cursor:pointer; }
+.gal-item img { width:100%; height:100%; object-fit:cover; transition:1s ease; filter: grayscale(80%); }
 .gal-item:hover img { filter: grayscale(0%); transform: scale(1.05); }
-.gal-overlay { position: absolute; inset:0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); opacity:0; transition: 0.5s; color: #d4af37; display:flex; align-items:flex-end; padding:20px; justify-content:center; font-family: 'Cinzel'; letter-spacing: 2px; }
+.gal-overlay { position:absolute; inset:0; background: linear-gradient(transparent, rgba(0,0,0,0.9)); opacity:0; transition:0.5s; display:flex; align-items:flex-end; justify-content:center; padding-bottom: 2rem; color: #d4af37; font-family:'Cormorant Garamond'; font-size:1.5rem; letter-spacing:2px;}
 .gal-item:hover .gal-overlay { opacity: 1; }
-.gold-btn { background: #d4af37; color: #000; border: none; padding: 10px 20px; font-family: 'Cinzel'; cursor: pointer; }
-.del-btn { position: absolute; top:10px; right:10px; background: red; color: white; border: none; padding: 5px 10px; z-index: 10; }
-footer { padding: 3rem; border-top: 1px solid rgba(212,175,55,0.2); }
-#admin-trig { cursor: pointer; color: #d4af37; font-size: 0.8rem; }
-.lightbox { position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99; display:flex; align-items:center; justify-content:center; }
-#lightbox-img { max-height:85%; border:1px solid #d4af37; }
-#lb-close { position:absolute; top:30px; right:50px; font-size:3rem; cursor:pointer; color:#d4af37;}
-@media(max-width: 768px) { h1 { font-size: 2.5rem; } .services { flex-direction: column; gap: 2rem; } .lux-box { padding: 2rem; } }
+.del-btn { position:absolute; top:20px; right:20px; background:rgba(255,0,0,0.8); color:#fff; border:none; padding:10px 15px; font-family:'Montserrat'; letter-spacing:1px; cursor:pointer; z-index:10; }
+.admin-ui { display:none; border: 1px solid #d4af37; padding:2rem; margin-top:3rem; }
+#up-btn { background:#d4af37; color:#000; border:none; padding:10px 20px; font-family:'Montserrat'; cursor:pointer; }
+footer { padding: 4rem; text-align:center; font-family:'Montserrat'; font-weight:300; font-size:0.8rem; letter-spacing:2px; color:rgba(255,255,255,0.2); cursor:pointer; }
+.lightbox { position:fixed; inset:0; background:rgba(0,0,0,0.98); z-index:999; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:0.4s; }
+.lightbox.show { opacity:1; pointer-events:all; }
+#lightbox-img { max-height:90%; border: 1px solid #d4af37; }
+#lb-close { position:absolute; top:40px; right:60px; color:#d4af37; font-size:3rem; cursor:pointer; font-weight:200; }
+@media(max-width:992px){ .rest-hero{ flex-direction:column; height:auto; } .rest-img{ width:100%; height:50vh; } .rest-text{ width:100%; padding:3rem 1rem;} .menu-feat{flex-direction:column; gap:2rem;} }

@@ -1,23 +1,30 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Prime Motors</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Motors</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
     <div class="neon-bg">
-        <header class="cyber-header">
+        <header class="cyber-header" data-aos="zoom-in" data-aos-duration="1500">
             <h1 class="neon-txt">PRIME_MOTORS</h1>
             <p class="neon-sub">Built for Speed. Exotic Sales. Custom Fabrication.</p>
         </header>
         <section class="cyber-gallery">
-            <h2 class="neon-h2">// THE_GARAGE</h2>
-            <div class="dynamic-gallery"></div>
-            <div id="admin-panel" class="cyber-admin" style="display:none;">
-                <input type="file" id="file-in" class="n-file"><button id="up-btn" class="neon-btn">INITIALIZE</button>
-            </div>
+            <h2 class="neon-h2" data-aos="fade-right">// THE_GARAGE</h2>
+            <div class="dynamic-gallery" id="gallery-grid"></div>
+            <div id="admin-panel" class="cyber-admin"><input type="file" id="file-in" class="n-file"><button id="up-btn" class="neon-btn">INITIALIZE</button></div>
             <div id="admin-trig" class="bypass">> BYPASS SECURITY</div>
         </section>
     </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

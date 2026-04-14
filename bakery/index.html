@@ -1,21 +1,31 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Golden Crust Bakery</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crust Bakery</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <div class="brutal-box">
-        <h1 class="bounce-title">Golden Crust</h1>
-        <p>Fresh artisan bread & custom cakes baked daily with joy.</p>
-    </div>
-    <div class="gallery-wrapper">
-        <h2 class="brutal-h2">Fresh Out The Oven!</h2>
-        <div class="dynamic-gallery"></div>
-        <div id="admin-panel" class="brutal-admin">
-            <input type="file" id="file-in"><button id="up-btn" class="brutal-btn">Add Pastry</button>
+    <div class="brutal-hero" data-aos="fade-down" data-aos-duration="1000">
+        <div class="brutal-box">
+            <h1 class="bounce-title">Golden Crust</h1>
+            <p>Fresh artisan bread & custom cakes baked daily with joy!</p>
         </div>
-        <div id="admin-trig" class="admin-txt">Owner Access</div>
     </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    <div class="b-wrapper">
+        <h2 class="brutal-h2" data-aos="zoom-in">Fresh Out The Oven</h2>
+        <div class="dynamic-gallery" id="gallery-grid"></div>
+        <div id="admin-panel" class="brutal-admin"><input type="file" id="file-in"><button id="up-btn">Add Pastry!</button></div>
+        <div id="admin-trig" class="admin-txt">Baker Login</div>
+    </div>
+    
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

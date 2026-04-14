@@ -1,26 +1,31 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@400;600;700&family=Roboto:wght@400;700;900&display=swap');
 * { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: 'Montserrat', sans-serif; background: #000; color: #fff; overflow-x: hidden; }
-.slant-hero { height: 90vh; background-size: cover; background-position: center; clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); position: relative; }
-.hero-overlay { position: absolute; inset:0; background: linear-gradient(to right, rgba(0,0,0,0.9), transparent); display: flex; flex-direction: column; justify-content: center; padding: 5%; }
-h1 { font-family: 'Bebas Neue', sans-serif; font-size: 8rem; line-height: 0.9; color: #fff; text-shadow: 4px 4px 0 #e60000; letter-spacing: 2px; }
-.hero-overlay p { font-size: 1.5rem; font-weight: 700; margin-top: 20px; max-width: 500px; text-transform: uppercase; color: #aaa; }
-.red-bar { background: #e60000; padding: 5rem 5%; transform: translateY(-5vw); clip-path: polygon(0 0, 100% 10vw, 100% 100%, 0 100%); margin-bottom: -5vw; position: relative; z-index: -1; padding-top: 10vw; }
-.red-bar h2 { font-family: 'Bebas Neue'; font-size: 4rem; text-align: center; margin-bottom: 1rem; }
-.services { text-align: center; font-weight: 700; font-size: 1.2rem; letter-spacing: 2px; }
-.dark-content { padding: 6rem 5%; background: #000; }
-.dark-content h2 { font-family: 'Bebas Neue'; font-size: 4rem; margin-bottom: 2rem; color: #e60000; }
-.dynamic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
-.gal-item { height: 300px; position: relative; cursor: pointer; overflow: hidden; }
-.gal-item img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.2); transition: 0.3s; }
-.gal-item:hover img { filter: grayscale(0%); transform: scale(1.1); }
-.gal-overlay { position: absolute; inset:0; border: 4px solid #e60000; opacity: 0; transition: 0.3s; pointer-events: none; }
-.gal-item:hover .gal-overlay { opacity: 1; inset: 10px; }
-.del-btn { position: absolute; top:15px; right:15px; background: #e60000; color: #fff; border:none; padding:5px 10px; font-weight:bold; cursor:pointer; }
-.red-btn { background: #e60000; color: #fff; border: none; padding: 10px 20px; font-family: 'Bebas Neue'; font-size: 1.2rem; cursor: pointer; }
-.admin { margin-top: 5rem; cursor: pointer; color: #444; font-family: 'Bebas Neue'; letter-spacing: 2px; }
-.lightbox { position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:99; display:flex; align-items:center; justify-content:center; }
-#lightbox-img { max-height:90%; border: 5px solid #e60000; }
-#lb-close { position:absolute; top:30px; right:40px; font-size:3rem; cursor:pointer; color:#e60000;}
-@media(max-width: 768px) { h1 { font-size: 5rem; } .slant-hero { clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); } }
+body { font-family: 'Roboto', sans-serif; background: #0b0b0b; color: #fff; overflow-x:hidden; }
+.gym-hero { height: 100vh; background-size: cover; background-position: center; position:relative; display:flex; align-items:center; justify-content:center; clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); }
+.overlay { position:absolute; inset:0; background: rgba(0,0,0,0.7); }
+.hero-content { position:relative; z-index:10; text-align:center; transform: skewY(-2deg); }
+h1 { font-family: 'Teko', sans-serif; font-size: 15vw; line-height: 0.8; color: #ff1e00; text-transform:uppercase; letter-spacing:5px; text-shadow: 5px 5px 0px #000; margin-bottom: 20px; }
+.hero-content p { font-size: 1.5rem; font-weight: 900; letter-spacing: 2px; text-transform:uppercase; color:#fff; }
+.red-slash { background: #ff1e00; padding: 8rem 5%; transform: skewY(-5deg) translateY(-5rem); margin-bottom:-5rem; position:relative; z-index:5; box-shadow: 0 20px 50px rgba(255,30,0,0.3); }
+.slash-content { transform: skewY(5deg); text-align:center; }
+.slash-content h2 { font-family: 'Teko'; font-size: 5rem; margin-bottom: 1rem; color:#000; line-height:1;}
+.slash-content p { font-size: 1.5rem; font-weight: 700; color:#111; }
+.gallery-sec { padding: 10rem 5% 5rem; background:#0b0b0b; }
+.gallery-sec h2 { font-family: 'Teko'; font-size: 6rem; color: #fff; text-align:center; margin-bottom: 3rem; transform: skewY(-2deg); }
+.dynamic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+.gal-item { height: 350px; position:relative; overflow:hidden; transform: skewY(-2deg); border: 2px solid #222; transition:0.3s; }
+.gal-item img { width:100%; height:100%; object-fit:cover; filter: grayscale(100%) contrast(1.2); transition: 0.5s; transform: scale(1.1); }
+.gal-item:hover { border-color: #ff1e00; box-shadow: 0 0 30px rgba(255,30,0,0.5); z-index:10; }
+.gal-item:hover img { filter: grayscale(0%); transform: scale(1.2); }
+.gal-overlay { position:absolute; inset:0; border: 5px solid transparent; transition:0.3s; display:flex; align-items:center; justify-content:center; color:#ff1e00; font-family:'Teko'; font-size:3rem; opacity:0; pointer-events:none; }
+.gal-item:hover .gal-overlay { border-color:#ff1e00; opacity:1; }
+.del-btn { position:absolute; top:10px; right:10px; background:#ff1e00; color:#fff; border:none; padding:10px 20px; font-family:'Teko'; font-size:1.5rem; cursor:pointer; z-index:10; transform: skewY(2deg); }
+.admin-ui { display:none; background:#222; padding:2rem; margin-top:4rem; border-left:10px solid #ff1e00; transform: skewY(-2deg); }
+#up-btn { background:#ff1e00; color:#fff; border:none; padding:15px 30px; font-family:'Teko'; font-size:2rem; cursor:pointer; }
+footer { padding:4rem; text-align:center; font-family:'Teko'; font-size:1.5rem; letter-spacing:5px; color:#444; cursor:pointer; }
+.lightbox { position:fixed; inset:0; background:rgba(11,11,11,0.95); z-index:999; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:0.3s; }
+.lightbox.show { opacity:1; pointer-events:all; }
+#lightbox-img { max-height:85%; border: 5px solid #ff1e00; transform: skewY(-2deg); box-shadow: 0 20px 50px rgba(255,30,0,0.5); }
+#lb-close { position:absolute; top:30px; right:40px; color:#ff1e00; font-size:4rem; cursor:pointer; }
+@media(max-width:768px){ h1 { font-size: 25vw; } .red-slash { transform: skewY(-10deg) translateY(-2rem); } .slash-content{ transform:skewY(10deg); } .gallery-sec h2{ font-size: 4rem; } }

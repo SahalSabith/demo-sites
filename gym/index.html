@@ -1,27 +1,38 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Iron and Spirit Pro</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron & Spirit Pro</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <div class="slant-hero" style="background-image: url('https://picsum.photos/seed/gymcover/1920/1080');">
-        <div class="hero-overlay">
-            <h1>IRON & SPIRIT<br>PRO</h1>
-            <p>Push past your physical limits with elite training.</p>
+    <header class="gym-hero" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80');">
+        <div class="overlay"></div>
+        <div class="hero-content" data-aos="zoom-out" data-aos-duration="1000">
+            <h1 class="glitch" data-text="DOMINATE">DOMINATE</h1>
+            <p>Forged in sweat. Engineered for greatness.</p>
         </div>
-    </div>
-    <div class="red-bar">
-        <h2>Unleash Potential</h2>
-        <div class="services"><span>1-on-1 Coaching</span> / <span>HIIT Dynamics</span> / <span>Recovery</span></div>
-    </div>
-    <div class="dark-content">
-        <h2>Facility Showcase</h2>
-        <div class="dynamic-gallery"></div>
-        <div id="admin-panel" style="display:none; margin-top: 2rem; background: #222; padding: 20px;">
-           <input type="file" id="file-in" style="color:#fff;"><button id="up-btn" class="red-btn">UPLOAD</button>
+    </header>
+    <section class="red-slash" data-aos="fade-up">
+        <div class="slash-content">
+            <h2>Unleash Your Limits</h2>
+            <p>Elite trainers and state-of-the-art bio-mechanics equipment.</p>
         </div>
-        <div id="admin-trig" class="admin">ADMIN LOGIN</div>
-    </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    </section>
+    <section class="gallery-sec">
+        <h2 data-aos="fade-right">The Facility</h2>
+        <div class="dynamic-gallery" id="gallery-grid"></div>
+        <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">LOAD DATA</button></div>
+    </section>
+    <footer id="admin-trig">SYSTEM LOGIN</footer>
+    
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>

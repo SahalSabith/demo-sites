@@ -1,27 +1,34 @@
 
 <!DOCTYPE html>
-<html>
-<head><title>Aura Boutique</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Boutique</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <div class="frame">
+    <div class="b-frame">
         <header class="boutique-hero">
-            <h1 class="giant-serif">AURA</h1>
-            <div class="hero-card">
-                <p>Curated elegance.</p>
-                <h3>Avant-Garde Apparel & Accessories</h3>
+            <h1 class="bg-text" data-aos="fade-in" data-aos-duration="2000">AURA</h1>
+            <div class="b-card" data-aos="fade-up" data-aos-duration="1200">
+                <p>Curated Elegance</p>
+                <h2>Avant-Garde Apparel & Delicate Accessories</h2>
             </div>
-            <img src="https://picsum.photos/seed/fashionher/600/800" alt="Fashion" class="overlap-img">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1920&q=80" alt="Fashion" class="b-img" data-aos="fade-left" data-aos-duration="1500">
         </header>
         <section class="gallery-sec">
-            <h2 class="sub-serif">The Collection</h2>
-            <div class="dynamic-gallery"></div>
-            <div id="admin-panel" style="display:none; margin-top: 3rem; background: #fff; padding: 2rem; border-radius: 20px;">
-                <input type="file" id="file-in"><button id="up-btn" class="soft-btn">Add to Collection</button>
-            </div>
+            <h3 class="sec-title" data-aos="fade-up">The Collection</h3>
+            <div class="dynamic-gallery" id="gallery-grid"></div>
+            <div id="admin-panel" class="admin-ui"><input type="file" id="file-in"><button id="up-btn">Append Collection</button></div>
         </section>
-        <footer id="admin-trig">Enter Dashboard</footer>
+        <footer id="admin-trig">Dashboard access</footer>
     </div>
-    <div id="lightbox" class="lightbox" style="display:none;"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
-    <script src="script.js"></script>
+    <div id="lightbox" class="lightbox"><span id="lb-close">&times;</span><img id="lightbox-img" src=""></div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../shared_admin.js"></script>
+    <script>AOS.init({once:true});</script>
 </body>
 </html>
