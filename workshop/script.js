@@ -1,165 +1,183 @@
-// Mobile Navigation
-const hamburger = document.querySelector('.hamburger');
-const navLinks = document.querySelector('.nav-links');
-const nav = document.querySelector('nav');
+// Wait for DOM to be ready
+document.addEventListener('DOMContentLoaded', () => {
 
-hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('nav-active');
-    hamburger.classList.toggle('toggle');
-});
+    // --- NAVIGATION LOGIC ---
+    const nav = document.querySelector('.glass-nav');
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
 
-// Close mobile nav on link click
-document.querySelectorAll('.nav-links li a').forEach(link => {
-    link.addEventListener('click', () => {
-        if (navLinks.classList.contains('nav-active')) {
-            navLinks.classList.remove('nav-active');
-            hamburger.classList.remove('toggle');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            nav.classList.add('scrolled');
+            // Parallax Hero Effect
+            const heroBg = document.querySelector('.hero-bg');
+            if(heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.4}px)`;
+        } else {
+            nav.classList.remove('scrolled');
+            const heroBg = document.querySelector('.hero-bg');
+            if(heroBg) heroBg.style.transform = `translateY(0)`;
         }
     });
-});
 
-// Sticky Navigation
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) nav.classList.add('sticky');
-    else nav.classList.remove('sticky');
-});
-
-// Scroll Reveal Animation (Intersection Observer is more performant)
-const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
-const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        const icon = hamburger.querySelector('i');
+        if(navLinks.classList.contains('active')) {
+            icon.classList.replace('ph-list', 'ph-x');
+        } else {
+            icon.classList.replace('ph-x', 'ph-list');
         }
     });
-}, observerOptions);
-document.querySelectorAll('.reveal').forEach(reveal => observer.observe(reveal));
-
-// Lightbox
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightbox-img');
-const closeLightbox = document.querySelector('.lightbox-close');
-
-function attachLightboxEvents() {
-    document.querySelectorAll('.gallery-item img').forEach(img => {
-        img.addEventListener('click', (e) => {
-            lightbox.classList.add('active');
-            lightboxImg.src = e.target.src;
+    
+    document.querySelectorAll('.nav-links li a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            hamburger.querySelector('i').classList.replace('ph-x', 'ph-list');
         });
     });
-}
 
-closeLightbox.addEventListener('click', () => lightbox.classList.remove('active'));
-lightbox.addEventListener('click', (e) => {
-    if (e.target !== lightboxImg) lightbox.classList.remove('active');
-});
-
-// Admin / Image Upload Feature
-const adminLock = document.getElementById('admin-lock');
-const adminPanel = document.getElementById('admin-panel');
-const imageUpload = document.getElementById('image-upload');
-const uploadBtn = document.getElementById('upload-btn');
-const galleryGrid = document.querySelector('.gallery-grid');
-let isAuthenticated = false;
-
-// Config
-const STORAGE_KEY = 'workshop_DEMO_IMAGES';
-// Standard dynamic seed for the demo defaults
-const defaultImages = [
-    'https://picsum.photos/seed/car1/800/800',
-    'https://picsum.photos/seed/car2/800/800',
-    'https://picsum.photos/seed/car3/800/800',
-    'https://picsum.photos/seed/car4/800/800',
-    'https://picsum.photos/seed/car5/800/800',
-    'https://picsum.photos/seed/car6/800/800'
-];
-
-function loadImages() {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    const imagesToRender = saved && saved.length > 0 ? saved : defaultImages;
+    // --- SCROLL ANIMATIONS (Intersection Observer) ---
+    const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
     
-    galleryGrid.innerHTML = '';
-    imagesToRender.forEach((src, index) => {
-        const div = document.createElement('div');
-        div.className = 'gallery-item';
-        div.innerHTML = `<img src="${src}" alt="Gallery Image" loading="lazy">
-            ${isAuthenticated ? `<button class="delete-btn" onclick="deleteImage(${index})">Remove</button>` : ''}`;
-        galleryGrid.appendChild(div);
+    document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+
+    // --- DYNAMIC IMAGE GALLERY & ADMIN ---
+    const STORAGE_KEY = 'workshop_PREMIUM_GALLERY';
+    const galleryGrid = document.getElementById('gallery-grid');
+    const adminPanel = document.getElementById('admin-panel');
+    const btnTrigger = document.getElementById('admin-lock');
+    const closeAdmin = document.querySelector('.close-admin');
+    const fileInput = document.getElementById('image-upload');
+    const uploadBtn = document.getElementById('upload-btn');
+    const fileMsg = document.querySelector('.file-msg');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.querySelector('.lightbox-close');
+
+    let isAuthenticated = false;
+
+    // High resolution defaults
+    const defaultImages = [
+        'https://picsum.photos/seed/sportscargal1/800/1000',
+        'https://picsum.photos/seed/sportscargal2/1000/800',
+        'https://picsum.photos/seed/sportscargal3/800/800',
+        'https://picsum.photos/seed/sportscargal4/800/1200',
+        'https://picsum.photos/seed/sportscargal5/1200/800',
+        'https://picsum.photos/seed/sportscargal6/800/1000'
+    ];
+
+    function renderGallery() {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        const imagesToRender = saved && saved.length > 0 ? saved : defaultImages;
+        
+        galleryGrid.innerHTML = '';
+        imagesToRender.forEach((src, index) => {
+            const div = document.createElement('div');
+            div.className = 'gallery-item-wrap scroll-reveal up visible'; // Already visible if rerendering
+            
+            div.innerHTML = `
+                <img src="${src}" alt="Gallery item" class="gallery-img" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="ph ph-arrows-out-simple" style="color:white; font-size: 1.5rem; margin-bottom: 5px;"></i>
+                    <span style="color:white; font-family: var(--heading-font); letter-spacing: 1px;">View Fullscreen</span>
+                </div>
+                ${isAuthenticated ? `<button class="gallery-delete" onclick="deleteImage(event, ${index})"><i class="ph ph-trash"></i></button>` : ''}
+            `;
+            
+            // Lightbox trigger event
+            div.addEventListener('click', (e) => {
+                // Ignore click if clicking delete button
+                if(e.target.closest('.gallery-delete')) return;
+                lightboxImg.src = src;
+                lightbox.classList.add('show');
+            });
+            
+            galleryGrid.appendChild(div);
+        });
+    }
+
+    renderGallery(); // Initial load
+
+    // Lightbox close
+    lightboxClose.addEventListener('click', () => lightbox.classList.remove('show'));
+    lightbox.addEventListener('click', (e) => {
+        if(e.target === lightbox) lightbox.classList.remove('show');
     });
-    attachLightboxEvents();
-}
 
-loadImages();
-
-adminLock.addEventListener('click', () => {
-    if (!isAuthenticated) {
-        const pwd = prompt("Enter Admin Password (hint: admin123):");
-        if (pwd === 'admin123') {
-            isAuthenticated = true;
-            adminPanel.classList.add('active');
-            adminLock.innerHTML = '&#128275; Logout';
-            loadImages(); 
-        } else if (pwd !== null) {
-            alert('Incorrect password.');
+    // Admin authentication
+    btnTrigger.addEventListener('click', () => {
+        if (!isAuthenticated) {
+            const pwd = prompt("Enter Terminal Passcode (hint: admin123):");
+            if (pwd === 'admin123') {
+                isAuthenticated = true;
+                adminPanel.classList.add('active');
+                btnTrigger.innerHTML = '<i class="ph ph-lock-open"></i> System Unlocked';
+                btnTrigger.style.color = "var(--primary)";
+                renderGallery(); // Re-render to show delete icons
+            } else if (pwd !== null) {
+                alert('Access Denied. Incorrect signature.');
+            }
+        } else {
+            isAuthenticated = false;
+            adminPanel.classList.remove('active');
+            btnTrigger.innerHTML = '<i class="ph ph-lock-key"></i> System Login';
+            btnTrigger.style.color = "";
+            renderGallery();
         }
-    } else {
-        isAuthenticated = false;
+    });
+
+    closeAdmin.addEventListener('click', () => {
         adminPanel.classList.remove('active');
-        adminLock.innerHTML = '&#128274; Admin';
-        loadImages();
+    });
+
+    // File input label changer
+    fileInput.addEventListener('change', (e) => {
+        if(e.target.files.length > 0) {
+            fileMsg.textContent = e.target.files[0].name;
+            uploadBtn.innerHTML = "Deploy Image <i class='ph ph-rocket-launch'></i>";
+        }
+    });
+
+    uploadBtn.addEventListener('click', () => {
+        const file = fileInput.files[0];
+        if (!file) return alert('Select an asset to deploy.');
+
+        // Convert locally for demo speed 
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            const base64Str = e.target.result;
+            const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || defaultImages;
+            saved.unshift(base64Str); // Add to beginning
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+            
+            uploadBtn.innerHTML = "<i class='ph ph-check-circle'></i> Deployed!";
+            fileInput.value = '';
+            fileMsg.textContent = "or drag and drop here";
+            
+            renderGallery();
+            
+            setTimeout(() => {
+                uploadBtn.textContent = "Upload to Showcase";
+            }, 2000);
+        };
+        reader.readAsDataURL(file);
+    });
+
+    window.deleteImage = function(e, index) {
+        e.stopPropagation(); // Stop event so lightbox doesn't trigger
+        if (!confirm('Remove this asset from public showcase?')) return;
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || defaultImages;
+        saved.splice(index, 1);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        renderGallery();
     }
 });
-
-uploadBtn.addEventListener('click', async () => {
-    const file = imageUpload.files[0];
-    if (!file) return alert('Please select an image first.');
-
-    // Cloudinary Setup (For Production replacement)
-    const CLOUD_NAME = 'your_cloud_name_here'; 
-    const UPLOAD_PRESET = 'your_preset_here';
-    
-    // DEMO LOCAL UPLOAD MODE using ObjectURL
-    // If you add your cloudinary details, uncomment the fetch below:
-    /*
-    const formData = new FormData();
-    formData.append('file', file);
-    formData.append('upload_preset', UPLOAD_PRESET);
-    uploadBtn.innerText = 'Uploading...';
-    try {
-        const res = await fetch(`https://api.cloudinary.com/v1_1/${CLOUD_NAME}/image/upload`, {
-            method: 'POST', body: formData
-        });
-        const data = await res.json();
-        saveImage(data.secure_url);
-    } catch(err) {
-        alert('Upload failed. Ensure Cloudinary settings are correct.');
-    }
-    */
-    
-    // Simulate Upload locally
-    const reader = new FileReader();
-    reader.onload = function(e) {
-        const base64Str = e.target.result;
-        saveImage(base64Str);
-        uploadBtn.innerText = 'Uploaded!';
-        setTimeout(() => uploadBtn.innerText = 'Upload to Gallery', 2000);
-        imageUpload.value = '';
-    };
-    reader.readAsDataURL(file); // Store as base64 so it persists in LocalStorage properly (unlike createObjectURL)
-});
-
-function saveImage(url) {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || defaultImages;
-    saved.push(url);
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-    loadImages();
-}
-
-window.deleteImage = function(index) {
-    if (!confirm('Are you sure you want to remove this image?')) return;
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || defaultImages;
-    saved.splice(index, 1);
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-    loadImages();
-}

@@ -3,118 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Savory Bites | Demo Website</title>
-    <meta name="description" content="A fine dining experience that blends tradition with modern flavors.">
+    <title>Savory Bites | Premium Experience</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <div class="logo">Savory Bites</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <div class="line1"></div>
-            <div class="line2"></div>
-            <div class="line3"></div>
+    <!-- Animated background gradient blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">Savory Bites</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Story</a></li>
+                <li><a href="#services">Expertise</a></li>
+                <li><a href="#gallery">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger"><i class="ph ph-list"></i></button>
         </div>
     </nav>
 
     <header id="home" class="hero">
-        <div>
-            <h1>Exquisite Culinary Delights</h1>
-            <p>A fine dining experience that blends tradition with modern flavors.</p>
-            <a href="#services" class="btn">Explore Our Services</a>
+        <div class="hero-bg" style="background-image: url('https://picsum.photos/seed/finediningcover/1920/1080');"></div>
+        <div class="hero-content">
+            <div class="reveal-box">
+                <span class="eyebrow intro-anim">Welcome to the elite</span>
+            </div>
+            <h1 class="stagger-heading">Culinary Excellence.</h1>
+            <p class="fade-up intro-anim-delay">A transcendent fine-dining experience merging classical tradition with avant-garde flavor profiles.</p>
+            <div class="hero-actions intro-anim-delay-2">
+                <a href="#services" class="btn primary-btn"><span class="btn-text">Discover</span> <i class="ph ph-arrow-right"></i></a>
+                <a href="#about" class="btn text-btn">Our Story</a>
+            </div>
         </div>
     </header>
 
-    <section id="about" class="reveal">
-        <h2 class="section-title">About Us</h2>
-        <div class="about-container">
-            <p>Welcome to Savory Bites. We pride ourselves on delivering top-tier experiences for our clients. Built on a foundation of quality, dedication, and passion, our team is committed to excellence in everything we do whether you are a regular or visiting for the first time. Experience premium quality in our local offering.</p>
-        </div>
-    </section>
+    <main>
+        <section id="about" class="section">
+            <div class="container section-grid">
+                <div class="section-text scroll-reveal left">
+                    <span class="badge">Who We Are</span>
+                    <h2 class="title">Defining the Standard of Excellence</h2>
+                    <p class="desc">We don't just provide a service; we curate an experience. Every detail of Savory Bites is meticulously crafted to ensure our clients receive nothing but world-class treatment. Our commitment to innovation and classical technique sets us apart.</p>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <h4>10+</h4>
+                            <span>Years Elite</span>
+                        </div>
+                        <div class="stat-box">
+                            <h4>99%</h4>
+                            <span>Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-wrapper scroll-reveal right">
+                    <img src="https://picsum.photos/seed/finediningstory/800/800" alt="About us" class="parallax-img">
+                    <div class="glass-float-card">Premium <br>Quality Assured</div>
+                </div>
+            </div>
+        </section>
 
-    <section id="services" class="reveal" style="background: var(--card-bg);">
-        <h2 class="section-title">Our Services</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Fine Dining</h3>
-                <p>A curated menu by our head chef.</p>
+        <section id="services" class="section split-bg">
+            <div class="container relative">
+                <div class="text-center mb-5 scroll-reveal up">
+                    <span class="badge">Our Expertise</span>
+                    <h2 class="title">Signature Services</h2>
+                </div>
+                
+                <div class="bento-grid">
+                    <div class="bento-card scroll-reveal up style-1">
+                        <div class="card-icon"><i class="ph ph-star-four"></i></div>
+                        <h3>Chef's Tasting</h3>
+                        <p>A curated 7-course menu by our head chef.</p>
+                    </div>
+                    <div class="bento-card scroll-reveal up delay-1 style-2">
+                        <div class="card-icon"><i class="ph ph-diamond"></i></div>
+                        <h3>Wine Pairing</h3>
+                        <p>Exclusive selections from world-renowned vineyards.</p>
+                    </div>
+                    <div class="bento-card scroll-reveal up delay-2 wide-card">
+                        <div class="card-icon"><i class="ph ph-crown"></i></div>
+                        <div class="wide-content">
+                            <h3>Private Dining</h3>
+                            <p>Intimate spaces tailored for your memorable moments.</p>
+                            <a href="#contact" class="btn-link">Book Now <i class="ph ph-arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <h3>Wine Tasting</h3>
-                <p>Pair your meal with our exclusive selection.</p>
-            </div>
-            <div class="card">
-                <h3>Private Events</h3>
-                <p>Host your special moments with us.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="gallery" class="reveal">
-        <h2 class="section-title">Gallery</h2>
-        <div class="gallery-grid">
-            <!-- Populated dynamically by JS -->
-        </div>
+        <!-- Dynamic Marquee Testimonials -->
+        <section class="marquee-section">
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <div class="testimonial">"Unparalleled attention to detail. The best experience." — Taylor M.</div>
+                    <div class="testimonial"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i> "Phenomenal from start to finish." — Jordan K.</div>
+                    <div class="testimonial">"Savory Bites redefines premium quality. Absolutely love it." — Alex D.</div>
+                    <div class="testimonial">"Unparalleled attention to detail. The best experience." — Taylor M.</div>
+                    <div class="testimonial"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i> "Phenomenal from start to finish." — Jordan K.</div>
+                    <div class="testimonial">"Savory Bites redefines premium quality. Absolutely love it." — Alex D.</div>
+                </div>
+            </div>
+        </section>
 
-        <!-- Hidden Admin Panel -->
-        <div id="admin-panel">
-            <h3>&#128274; Admin Panel: Image Management</h3>
-            <div class="admin-controls">
-                <input type="file" id="image-upload" accept="image/*">
-                <button class="btn" id="upload-btn">Upload to Gallery</button>
-            </div>
-            <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.8;">Images are stored via Cloudinary uploads or locally simulated depending on config.</p>
-        </div>
-    </section>
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="flex-between mb-4 scroll-reveal up">
+                    <div>
+                        <span class="badge">Portfolio</span>
+                        <h2 class="title">Visual Showcase</h2>
+                    </div>
+                    <p class="desc minimal">A curated selection of our finest work, demonstrating our capabilities and aesthetic vision.</p>
+                </div>
+                
+                <div class="masonry-gallery" id="gallery-grid">
+                    <!-- Javascript populates this -->
+                </div>
 
-    <div id="lightbox" class="lightbox">
-        <span class="lightbox-close">&times;</span>
-        <img id="lightbox-img" src="" alt="Enlarged view">
-    </div>
+                <!-- Admin Dashboard for Images -->
+                <div id="admin-panel" class="glass-admin">
+                    <div class="admin-header">
+                        <h3><i class="ph ph-faders"></i> Gallery Management</h3>
+                        <span class="close-admin"><i class="ph ph-x"></i></span>
+                    </div>
+                    <div class="admin-body">
+                        <label for="image-upload" class="file-drop-area">
+                            <span class="fake-btn">Choose Image</span>
+                            <span class="file-msg">or drag and drop here</span>
+                            <input class="file-input" type="file" id="image-upload" accept="image/*">
+                        </label>
+                        <button class="btn primary-btn admin-btn" id="upload-btn">Upload to Showcase</button>
+                        <p class="admin-note"><i class="ph ph-info"></i> Images are processed via LocalStorage Base64 or Cloudinary endpoints.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="testimonials" class="reveal" style="background: var(--card-bg);">
-        <h2 class="section-title">What They Say</h2>
-        <div class="grid">
-            <div class="card">
-                <p class="testimonial">"Absolutely outstanding service! I've never been more impressed by the quality and attention to detail. Highly recommend Savory Bites!"</p>
-                <p class="testimonial-author">- Sarah Jenkins</p>
+        <section id="contact" class="section">
+            <div class="container section-grid">
+                <div class="contact-info scroll-reveal left">
+                    <span class="badge">Get in Touch</span>
+                    <h2 class="title">Let's Create<br>Something Beautiful</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <div class="icon-circle"><i class="ph ph-map-pin"></i></div>
+                            <div>
+                                <h5>Location</h5>
+                                <p>123 Luxury Boulevard, Metro City, 90210</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-circle"><i class="ph ph-phone"></i></div>
+                            <div>
+                                <h5>Direct Line</h5>
+                                <p>+1 (555) 987-6543</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="form-wrapper scroll-reveal right">
+                    <form class="modern-form" onsubmit="event.preventDefault(); alert('Message successfully sent!');">
+                        <h4>Send an Inquiry</h4>
+                        <div class="input-modern">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-modern">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="input-modern">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn primary-btn full-w">Submit Inquiry <i class="ph ph-paper-plane-tilt"></i></button>
+                    </form>
+                </div>
             </div>
-            <div class="card">
-                <p class="testimonial">"A wonderful experience from start to finish. The team is friendly, professional, and excellent at what they do."</p>
-                <p class="testimonial-author">- Mark T.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="reveal">
-        <h2 class="section-title">Contact & Location</h2>
-        <div class="grid" style="align-items: start;">
-            <div class="card">
-                <form onsubmit="event.preventDefault(); alert('We received your message!');">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea rows="5" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn">Send Inquiry</button>
-                </form>
-            </div>
-            <div class="card map-placeholder" style="height: 100%; display: flex; align-items: center; justify-content: center; background: #ddd; color: #555;">
-                <p>[ Google Maps Placeholder ]</p>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 Savory Bites. Premium Local Business Demo.</p>
-        <span id="admin-lock" class="admin-lock" title="Click to access Admin Panel">&#128274; Admin</span>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Savory Bites. Premium Web Presence.</p>
+            <div class="admin-trigger" id="admin-lock" title="Admin Portal">
+                <i class="ph ph-lock-key"></i> System Login
+            </div>
+        </div>
     </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close"><i class="ph ph-x"></i></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Zoomed view">
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
